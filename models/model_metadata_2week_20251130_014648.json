@@ -1,0 +1,65 @@
+{
+  "prediction_horizon": "2week",
+  "best_model_name": "random_forest",
+  "metrics": {
+    "random_forest": {
+      "best_params": {
+        "max_depth": 10,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "min_samples_split": 5,
+        "n_estimators": 50
+      },
+      "train_mae": 0.2539694803744694,
+      "train_rmse": 1.8699437628524733,
+      "train_r2": 0.9813573761731159,
+      "val_mae": 0.01582631370477951,
+      "val_rmse": 0.21248560392757057,
+      "val_r2": 0.0
+    }
+  },
+  "feature_columns": [
+    "temperature",
+    "humidity",
+    "rainfall",
+    "pressure",
+    "wind_speed",
+    "elevation",
+    "water_body_proximity",
+    "population_density",
+    "temperature_7d_avg",
+    "temperature_14d_avg",
+    "temperature_7d_std",
+    "humidity_7d_avg",
+    "humidity_14d_avg",
+    "humidity_7d_std",
+    "rainfall_7d_avg",
+    "rainfall_14d_avg",
+    "rainfall_7d_std",
+    "pressure_7d_avg",
+    "pressure_14d_avg",
+    "pressure_7d_std",
+    "wind_speed_7d_avg",
+    "wind_speed_14d_avg",
+    "wind_speed_7d_std",
+    "cases_lag_1d",
+    "cases_lag_2d",
+    "cases_lag_3d",
+    "cases_lag_4d",
+    "cases_lag_7d",
+    "cases_lag_14d",
+    "month",
+    "is_monsoon",
+    "is_summer",
+    "is_winter",
+    "day_of_week",
+    "is_weekend"
+  ],
+  "training_date": "2025-11-30T01:46:48.258801",
+  "model_paths": {
+    "best_model": "../models/best_model_2week_20251130_014648.joblib",
+    "individual_models": {
+      "random_forest": "../models/random_forest_2week_20251130_014648.joblib"
+    }
+  }
+}
