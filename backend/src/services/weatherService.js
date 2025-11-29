@@ -26,7 +26,7 @@ class WeatherService {
       return this.formatWeatherData(response.data);
     } catch (error) {
       console.error('Error fetching current weather:', error.message);
-      return this.getMockWeatherData();
+      throw error;
     }
   }
 
@@ -47,7 +47,7 @@ class WeatherService {
       return this.formatForecastData(response.data);
     } catch (error) {
       console.error('Error fetching weather forecast:', error.message);
-      return this.getMockForecastData();
+      throw error;
     }
   }
 

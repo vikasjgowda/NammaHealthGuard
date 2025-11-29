@@ -1,58 +1,63 @@
 import React from 'react';
-import { CloudIcon, SunIcon, CloudRainIcon, ThermometerIcon } from '@heroicons/react/24/outline';
+import { CloudIcon, SunIcon, BeakerIcon, ArrowTrendingUpIcon } from '@heroicons/react/24/outline';
 
 const WeatherWidget = ({ weather }) => {
-  if (!weather) {
-    return (
-      <div className="text-center py-8">
-        <CloudIcon className="w-12 h-12 text-gray-400 mx-auto mb-2" />
-        <p className="text-sm text-gray-600">Weather data not available</p>
+  if (!weather) return (
+    <div className="flex items-center justify-center h-40 text-slate-400">
+      <div className="text-center">
+        <CloudIcon className="w-10 h-10 mx-auto mb-2 opacity-50" />
+        <p>Weather data unavailable</p>
       </div>
-    );
-  }
+    </div>
+  );
 
-  const getWeatherIcon = (description) => {
-    const desc = description?.toLowerCase() || '';
-    if (desc.includes('rain') || desc.includes('drizzle')) {
-      return <CloudRainIcon className="w-8 h-8 text-blue-500" />;
-    } else if (desc.includes('cloud')) {
-      return <CloudIcon className="w-8 h-8 text-gray-500" />;
-    } else {
-      return <SunIcon className="w-8 h-8 text-yellow-500" />;
-    }
+  const { temperature, humidity, rainfall, wind_speed, description } = weather;
+
+  const formatValue = (val) => {
+    return typeof val === 'number' ? val.toFixed(1) : val;
   };
 
   return (
-    <div className="space-y-4">
-      <div className="flex items-center justify-center">
-        {getWeatherIcon(weather.description)}
-        <div className="ml-3">
-          <div className="text-2xl font-bold text-gray-900">{weather.temperature}°C</div>
-          <div className="text-sm text-gray-600 capitalize">{weather.description}</div>
+    <div className="relative">
+      <div className="flex items-center justify-between mb-6">
+        <div>
+          <div className="text-5xl font-bold text-slate-800 tracking-tight">
+            {formatValue(temperature)}°
+          </div>
+          <div className="text-slate-500 font-medium mt-1 capitalize flex items-center">
+            {description || 'Partly Cloudy'}
+          </div>
+        </div>
+        <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center text-orange-500 shadow-inner">
+          <SunIcon className="w-10 h-10" />
         </div>
       </div>
 
       <div className="grid grid-cols-2 gap-4">
-        <div className="text-center">
-          <div className="flex items-center justify-center mb-1">
-            <ThermometerIcon className="w-4 h-4 text-red-500 mr-1" />
-            <span className="text-xs text-gray-600">Humidity</span>
+        <div className="bg-blue-50/50 rounded-xl p-3 border border-blue-100">
+          <div className="flex items-center space-x-2 mb-1">
+            <BeakerIcon className="w-4 h-4 text-blue-500" />
+            <span className="text-xs font-medium text-slate-500 uppercase">Humidity</span>
           </div>
-          <div className="text-lg font-semibold text-gray-900">{weather.humidity}%</div>
+          <div className="text-lg font-bold text-slate-800">{formatValue(humidity)}%</div>
         </div>
 
-        <div className="text-center">
-          <div className="flex items-center justify-center mb-1">
-            <CloudRainIcon className="w-4 h-4 text-blue-500 mr-1" />
-            <span className="text-xs text-gray-600">Rainfall</span>
+        <div className="bg-indigo-50/50 rounded-xl p-3 border border-indigo-100">
+          <div className="flex items-center space-x-2 mb-1">
+            <CloudIcon className="w-4 h-4 text-indigo-500" />
+            <span className="text-xs font-medium text-slate-500 uppercase">Rainfall</span>
           </div>
-          <div className="text-lg font-semibold text-gray-900">{weather.rainfall?.toFixed(1) || 0}mm</div>
+          <div className="text-lg font-bold text-slate-800">{formatValue(rainfall)}mm</div>
         </div>
-      </div>
 
-      <div className="pt-3 border-t border-gray-200">
-        <div className="text-xs text-gray-500 text-center">
-          Last updated: {new Date(weather.timestamp || Date.now()).toLocaleTimeString()}
+        <div className="bg-slate-50/50 rounded-xl p-3 border border-slate-100 col-span-2">
+          <div className="flex items-center space-x-2 mb-1">
+            <ArrowTrendingUpIcon className="w-4 h-4 text-slate-500" />
+            <span className="text-xs font-medium text-slate-500 uppercase">Malaria Impact</span>
+          </div>
+          <div className="text-sm text-slate-600 leading-relaxed">
+            Current conditions are <span className="font-bold text-amber-600">moderately favorable</span> for mosquito breeding.
+          </div>
         </div>
       </div>
     </div>

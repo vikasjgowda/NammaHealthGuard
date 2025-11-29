@@ -1,232 +1,172 @@
-import React, { useEffect, useRef, useState } from 'react';
-import * as d3 from 'd3';
-import * as d3Geo from 'd3-geo';
+import React, { useEffect, useState } from 'react';
+import { MapContainer, TileLayer, GeoJSON, useMap } from 'react-leaflet';
+import 'leaflet/dist/leaflet.css';
+import L from 'leaflet';
+import wardData from '../data/bengaluru_wards.json';
 
-const MalariaMap = ({ predictions, wards, onWardSelect }) => {
-  const svgRef = useRef(null);
-  const tooltipRef = useRef(null);
-  const [selectedWardId, setSelectedWardId] = useState(null);
+// Fix for default marker icon
+delete L.Icon.Default.prototype._getIconUrl;
+L.Icon.Default.mergeOptions({
+  iconRetinaUrl: require('leaflet/dist/images/marker-icon-2x.png'),
+  iconUrl: require('leaflet/dist/images/marker-icon.png'),
+  shadowUrl: require('leaflet/dist/images/marker-shadow.png'),
+});
+
+const Legend = () => {
+  const map = useMap();
 
   useEffect(() => {
-    if (!svgRef.current || !wards.length) return;
+    const legend = L.control({ position: 'bottomright' });
 
-    // Clear previous content
-    d3.select(svgRef.current).selectAll('*').remove();
+    legend.onAdd = () => {
+      const div = L.DomUtil.create('div', 'info legend');
+      const grades = ['low', 'moderate', 'high', 'critical'];
+      const colors = ['#10b981', '#f59e0b', '#ef4444', '#7f1d1d'];
+      const labels = ['Low', 'Moderate', 'High', 'Critical'];
 
-    // Set up dimensions
-    const width = 800;
-    const height = 600;
-    const margin = { top: 20, right: 20, bottom: 20, left: 20 };
+      let labelsHtml = '<div class="bg-white/90 backdrop-blur-sm p-3 rounded-lg shadow-lg border border-slate-200">';
+      labelsHtml += '<h4 class="text-xs font-bold text-slate-700 mb-2 uppercase">Risk Levels</h4>';
 
-    // Create SVG
-    const svg = d3.select(svgRef.current)
-      .attr('width', width)
-      .attr('height', height)
-      .attr('viewBox', [0, 0, width, height]);
+      for (let i = 0; i < grades.length; i++) {
+        labelsHtml +=
+          '<div class="flex items-center mb-1">' +
+          '<i style="background:' + colors[i] + '; width: 12px; height: 12px; display: inline-block; margin-right: 8px; border-radius: 2px;"></i> ' +
+          '<span class="text-xs text-slate-600">' + labels[i] + '</span>' +
+          '</div>';
+      }
+      labelsHtml += '</div>';
+      div.innerHTML = labelsHtml;
+      return div;
+    };
 
-    // Create tooltip
-    const tooltip = d3.select(tooltipRef.current)
-      .style('opacity', 0)
-      .style('position', 'absolute')
-      .style('pointer-events', 'none');
+    legend.addTo(map);
+    return () => legend.remove();
+  }, [map]);
 
-    // Set up color scale for risk levels
-    const colorScale = d3.scaleOrdinal()
-      .domain(['low', 'moderate', 'high', 'critical'])
-      .range(['#10b981', '#f59e0b', '#ef4444', '#7c2d12']);
+  return null;
+};
 
-    // Create projection for Bengaluru area
-    const projection = d3Geo.geoMercator()
-      .center([77.6, 12.97]) // Center on Bengaluru
-      .scale(80000) // Scale for ward-level detail
-      .translate([width / 2, height / 2]);
+const MalariaMap = ({ predictions, wards, onWardSelect }) => {
+  const [geoJsonData, setGeoJsonData] = useState(null);
 
-    const path = d3Geo.geoPath().projection(projection);
+  useEffect(() => {
+    // In a real app, we might merge the GeoJSON with live data here
+    // For now, we use the imported mock GeoJSON
+    setGeoJsonData(wardData);
+  }, []);
 
-    // Create a map from predictions for quick lookup
-    const predictionMap = {};
-    predictions.forEach(pred => {
-      predictionMap[pred.ward_id] = pred;
+  const getRiskColor = (riskLevel) => {
+    switch (riskLevel) {
+      case 'low': return '#10b981';
+      case 'moderate': return '#f59e0b';
+      case 'high': return '#ef4444';
+      case 'critical': return '#7f1d1d';
+      default: return '#cbd5e1';
+    }
+  };
+
+  const style = (feature) => {
+    const wardId = feature.properties.ward_id;
+    const prediction = predictions.find(p => p.ward_id === wardId);
+    const riskLevel = prediction ? prediction.risk_level : 'unknown';
+
+    return {
+      fillColor: getRiskColor(riskLevel),
+      weight: 2,
+      opacity: 1,
+      color: 'white',
+      dashArray: '3',
+      fillOpacity: 0.6
+    };
+  };
+
+  const onEachFeature = (feature, layer) => {
+    const wardId = feature.properties.ward_id;
+    const prediction = predictions.find(p => p.ward_id === wardId);
+
+    const tooltipContent = `
+      <div class="p-2">
+        <h3 class="font-bold text-slate-800">${feature.properties.ward_name}</h3>
+        <p class="text-xs text-slate-500 mb-1">ID: ${wardId}</p>
+        <div class="grid grid-cols-2 gap-x-4 gap-y-1 text-xs mt-2">
+          <span class="text-slate-500">Predicted Cases:</span>
+          <span class="font-semibold text-slate-800">${prediction?.prediction?.toFixed(1) || 'N/A'}</span>
+          <span class="text-slate-500">Risk Level:</span>
+          <span class="font-bold uppercase ${prediction?.risk_level === 'low' ? 'text-green-600' :
+        prediction?.risk_level === 'moderate' ? 'text-amber-600' :
+          prediction?.risk_level === 'high' ? 'text-red-600' :
+            'text-red-900'
+      }">${prediction?.risk_level || 'Unknown'}</span>
+        </div>
+      </div>
+    `;
+
+    layer.bindTooltip(tooltipContent, {
+      permanent: false,
+      direction: 'top',
+      className: 'glass-tooltip'
     });
 
-    // Draw wards
-    const wardGroup = svg.append('g')
-      .attr('class', 'wards');
-
-    // Since we don't have real GeoJSON polygons, create mock rectangles for each ward
-    const wardSpacing = 60;
-    const wardsPerRow = Math.ceil(Math.sqrt(wards.length));
-    const startX = 100;
-    const startY = 100;
-
-    wards.forEach((ward, index) => {
-      const row = Math.floor(index / wardsPerRow);
-      const col = index % wardsPerRow;
-
-      const x = startX + col * wardSpacing;
-      const y = startY + row * wardSpacing;
-
-      // Get prediction data for this ward
-      const prediction = predictionMap[ward.ward_id];
-
-      // Create ward rectangle
-      const wardRect = wardGroup.append('rect')
-        .attr('x', x)
-        .attr('y', y)
-        .attr('width', 40)
-        .attr('height', 30)
-        .attr('fill', prediction ? colorScale(prediction.risk_level) : '#e5e7eb')
-        .attr('stroke', selectedWardId === ward.ward_id ? '#2563eb' : '#ffffff')
-        .attr('stroke-width', selectedWardId === ward.ward_id ? 3 : 1)
-        .attr('rx', 4)
-        .style('cursor', 'pointer')
-        .on('click', () => {
-          const wardData = {
-            ...ward,
-            ...prediction
-          };
-          setSelectedWardId(ward.ward_id);
-          onWardSelect(wardData);
-        })
-        .on('mouseover', function(event) {
-          d3.select(this)
-            .attr('stroke', '#2563eb')
-            .attr('stroke-width', 2);
-
-          const wardData = {
-            ...ward,
-            ...prediction
-          };
-
-          tooltip.transition()
-            .duration(200)
-            .style('opacity', 1);
-
-          tooltip.html(`
-            <div class="font-semibold">${ward.ward_name}</div>
-            <div class="text-sm">Ward ID: ${ward.ward_id}</div>
-            <div class="text-sm">Population: ${ward.population_density?.toLocaleString() || 'N/A'}</div>
-            <div class="text-sm">Predicted Cases: ${prediction?.prediction?.toFixed(2) || 'N/A'}</div>
-            <div class="text-sm">Risk Level: <span class="${
-              prediction?.risk_level === 'low' ? 'text-green-600' :
-              prediction?.risk_level === 'moderate' ? 'text-yellow-600' :
-              prediction?.risk_level === 'high' ? 'text-red-600' :
-              'text-red-900'
-            } font-medium">${prediction?.risk_level?.toUpperCase() || 'UNKNOWN'}</span></div>
-            <div class="text-sm">Confidence: ${prediction?.confidence || 'N/A'}</div>
-          `)
-          .style('left', (event.pageX + 10) + 'px')
-          .style('top', (event.pageY - 10) + 'px');
-        })
-        .on('mouseout', function() {
-          if (selectedWardId !== ward.ward_id) {
-            d3.select(this)
-              .attr('stroke', '#ffffff')
-              .attr('stroke-width', 1);
-          }
-
-          tooltip.transition()
-            .duration(500)
-            .style('opacity', 0);
+    layer.on({
+      mouseover: (e) => {
+        const layer = e.target;
+        layer.setStyle({
+          weight: 3,
+          color: '#0ea5e9',
+          dashArray: '',
+          fillOpacity: 0.8
         });
+        layer.bringToFront();
+      },
+      mouseout: (e) => {
+        const layer = e.target;
+        // Reset style
+        // We need to re-apply the original style function logic
+        // But Leaflet's resetStyle requires the GeoJSON layer reference which is tricky here
+        // So we manually reset to approximate defaults
+        const prediction = predictions.find(p => p.ward_id === wardId);
+        const riskLevel = prediction ? prediction.risk_level : 'unknown';
 
-      // Add ward label
-      wardGroup.append('text')
-        .attr('x', x + 20)
-        .attr('y', y + 20)
-        .attr('text-anchor', 'middle')
-        .attr('font-size', '10px')
-        .attr('font-weight', 'bold')
-        .attr('fill', '#ffffff')
-        .attr('pointer-events', 'none')
-        .text(ward.ward_id.replace('B', ''));
-
-      // Add prediction value if available
-      if (prediction) {
-        wardGroup.append('text')
-          .attr('x', x + 20)
-          .attr('y', y + 35)
-          .attr('text-anchor', 'middle')
-          .attr('font-size', '8px')
-          .attr('fill', '#ffffff')
-          .attr('pointer-events', 'none')
-          .text(prediction.prediction.toFixed(1));
+        layer.setStyle({
+          fillColor: getRiskColor(riskLevel),
+          weight: 2,
+          color: 'white',
+          dashArray: '3',
+          fillOpacity: 0.6
+        });
+      },
+      click: () => {
+        if (prediction) {
+          onWardSelect({
+            ...feature.properties,
+            ...prediction
+          });
+        }
       }
     });
-
-    // Add legend
-    const legend = svg.append('g')
-      .attr('class', 'legend')
-      .attr('transform', `translate(${width - 150}, 30)`);
-
-    const legendData = [
-      { label: 'Low Risk', color: '#10b981' },
-      { label: 'Moderate Risk', color: '#f59e0b' },
-      { label: 'High Risk', color: '#ef4444' },
-      { label: 'Critical Risk', color: '#7c2d12' }
-    ];
-
-    legend.selectAll('rect')
-      .data(legendData)
-      .enter()
-      .append('rect')
-      .attr('x', 0)
-      .attr('y', (d, i) => i * 20)
-      .attr('width', 15)
-      .attr('height', 15)
-      .attr('fill', d => d.color)
-      .attr('rx', 2);
-
-    legend.selectAll('text')
-      .data(legendData)
-      .enter()
-      .append('text')
-      .attr('x', 20)
-      .attr('y', (d, i) => i * 20 + 12)
-      .attr('font-size', '12px')
-      .attr('fill', '#374151')
-      .text(d => d.label);
-
-    // Add title
-    svg.append('text')
-      .attr('x', width / 2)
-      .attr('y', 25)
-      .attr('text-anchor', 'middle')
-      .attr('font-size', '16px')
-      .attr('font-weight', 'bold')
-      .attr('fill', '#1f2937')
-      .text('Bengaluru Ward Malaria Risk Map');
-
-    // Add subtitle
-    svg.append('text')
-      .attr('x', width / 2)
-      .attr('y', 45)
-      .attr('text-anchor', 'middle')
-      .attr('font-size', '12px')
-      .attr('fill', '#6b7280')
-      .text('AI-Predicted Malaria Cases (1-week ahead)');
-
-  }, [predictions, wards, selectedWardId]);
-
-  const handleWardClick = (wardId) => {
-    setSelectedWardId(wardId);
   };
 
   return (
-    <div className="relative w-full h-full">
-      <svg ref={svgRef} className="w-full h-full"></svg>
-      <div ref={tooltipRef} className="tooltip"></div>
-
-      {/* Instructions */}
-      <div className="absolute bottom-4 left-4 bg-white bg-opacity-90 p-3 rounded-lg shadow-sm max-w-xs">
-        <h4 className="text-sm font-semibold text-gray-800 mb-1">How to use:</h4>
-        <ul className="text-xs text-gray-600 space-y-1">
-          <li>• Click on any ward to view details</li>
-          <li>• Hover for prediction information</li>
-          <li>• Colors indicate malaria risk levels</li>
-          <li>• Numbers show predicted cases</li>
-        </ul>
-      </div>
+    <div className="h-full w-full rounded-2xl overflow-hidden shadow-inner border border-slate-200 relative z-0">
+      <MapContainer
+        center={[12.9716, 77.5946]}
+        zoom={12}
+        style={{ height: '100%', width: '100%' }}
+        scrollWheelZoom={false}
+      >
+        <TileLayer
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+        />
+        {geoJsonData && (
+          <GeoJSON
+            data={geoJsonData}
+            style={style}
+            onEachFeature={onEachFeature}
+          />
+        )}
+        <Legend />
+      </MapContainer>
     </div>
   );
 };
