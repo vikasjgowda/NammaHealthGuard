@@ -86,7 +86,7 @@ An intelligent, real-time malaria risk prediction and surveillance platform that
 
 ### 🔑 Login Credentials
 ```
-Email: admin@nammahealthguard.com
+Email: admin@nhg.com
 Password: admin
 Role: Administrator
 ```
@@ -252,7 +252,7 @@ F1-Score: 86.6%
 # Test authentication
 curl -X POST http://localhost:3001/api/auth/login \
   -H "Content-Type: application/json" \
-  -d '{"email":"admin@nammahealthguard.com","password":"admin"}'
+  -d '{"email":"admin@nhg.com","password":"admin"}'
 
 # Test predictions
 curl -H "Authorization: Bearer YOUR_JWT_TOKEN" \
