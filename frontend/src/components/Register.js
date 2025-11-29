@@ -58,7 +58,7 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
       // Remove confirmPassword from submission
       const { confirmPassword, ...submitData } = formData;
 
-      const response = await apiService.request('/auth/register', {
+      const response = await apiService.request('/api/auth/register', {
         method: 'POST',
         body: JSON.stringify(submitData)
       });

@@ -26,7 +26,7 @@ const Login = ({ onLogin, onSwitchToRegister, onClose }) => {
     setError('');
 
     try {
-      const response = await apiService.request('/auth/login', {
+      const response = await apiService.request('/api/auth/login', {
         method: 'POST',
         body: JSON.stringify(formData)
       });
