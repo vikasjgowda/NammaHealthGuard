@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { MapContainer, TileLayer, GeoJSON, useMap } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
-import wardData from '../data/bengaluru_wards.json';
+import apiService from '../services/api';
 
 // Fix for default marker icon
 delete L.Icon.Default.prototype._getIconUrl;
@@ -48,11 +48,41 @@ const Legend = () => {
 
 const MalariaMap = ({ predictions, wards, onWardSelect }) => {
   const [geoJsonData, setGeoJsonData] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
 
   useEffect(() => {
-    // In a real app, we might merge the GeoJSON with live data here
-    // For now, we use the imported mock GeoJSON
-    setGeoJsonData(wardData);
+    const fetchWardData = async () => {
+      try {
+        setLoading(true);
+        setError(null);
+
+        // Fetch ward data from backend API
+        const wardData = await apiService.getWards();
+
+        // Convert ward data to GeoJSON format
+        const geoJson = {
+          type: 'FeatureCollection',
+          features: wardData.map(ward => ({
+            type: 'Feature',
+            properties: ward,
+            geometry: {
+              type: 'Polygon',
+              coordinates: [generateWardPolygon(ward)]
+            }
+          }))
+        };
+
+        setGeoJsonData(geoJson);
+      } catch (err) {
+        console.error('Failed to fetch ward data:', err);
+        setError('Failed to load ward data');
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchWardData();
   }, []);
 
   const getRiskColor = (riskLevel) => {
@@ -145,6 +175,46 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
       }
     });
   };
+
+  // Generate a simple polygon around ward center
+  const generateWardPolygon = (ward) => {
+    const lat = ward.latitude || 12.9716;
+    const lng = ward.longitude || 77.5946;
+
+    // Create a small rectangle around the ward center
+    // Approximately 500m x 500m at Bengaluru latitude
+    const size = 0.0045; // degrees (~500m)
+
+    return [
+      [lng - size, lat - size],
+      [lng + size, lat - size],
+      [lng + size, lat + size],
+      [lng - size, lat + size],
+      [lng - size, lat - size] // Close the polygon
+    ];
+  };
+
+  if (loading) {
+    return (
+      <div className="h-full w-full rounded-2xl overflow-hidden shadow-inner border border-slate-200 relative z-0 flex items-center justify-center bg-slate-50">
+        <div className="text-center">
+          <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600 mx-auto mb-2"></div>
+          <p className="text-sm text-slate-600">Loading ward data...</p>
+        </div>
+      </div>
+    );
+  }
+
+  if (error) {
+    return (
+      <div className="h-full w-full rounded-2xl overflow-hidden shadow-inner border border-slate-200 relative z-0 flex items-center justify-center bg-red-50">
+        <div className="text-center">
+          <p className="text-sm text-red-600 mb-2">Failed to load map data</p>
+          <p className="text-xs text-slate-500">{error}</p>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="h-full w-full rounded-2xl overflow-hidden shadow-inner border border-slate-200 relative z-0">

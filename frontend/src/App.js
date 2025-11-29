@@ -1,21 +1,52 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import Dashboard from './components/Dashboard';
+import Login from './components/Login';
+import Register from './components/Register';
 import LoadingSpinner from './components/LoadingSpinner';
 import ErrorMessage from './components/ErrorMessage';
+import apiService from './services/api';
+
+// Authentication helper functions
+const getAuthToken = () => localStorage.getItem('authToken');
+const getUser = () => {
+  const userStr = localStorage.getItem('user');
+  return userStr ? JSON.parse(userStr) : null;
+};
+const setAuthToken = (token) => localStorage.setItem('authToken', token);
+const setUser = (user) => localStorage.setItem('user', JSON.stringify(user));
+const clearAuth = () => {
+  localStorage.removeItem('authToken');
+  localStorage.removeItem('user');
+};
 
 function App() {
+  // Authentication state
+  const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [user, setUser] = useState(null);
+  const [currentView, setCurrentView] = useState('login'); // 'login' or 'register'
+
+  // Dashboard data state
   const [data, setData] = useState({
     predictions: [],
     wards: [],
-    weather: null,
-    hospitalAdmissions: []
+    weather: null
   });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
+  // Check authentication on app load
   useEffect(() => {
-    fetchAllData();
+    const token = getAuthToken();
+    const savedUser = getUser();
+
+    if (token && savedUser) {
+      setUser(savedUser);
+      setIsAuthenticated(true);
+      fetchAllData();
+    } else {
+      setLoading(false);
+    }
   }, []);
 
   const fetchAllData = async () => {
@@ -24,18 +55,17 @@ function App() {
       setError(null);
 
       // Fetch data from all API endpoints
-      const [predictionsRes, wardsRes, weatherRes, admissionsRes] = await Promise.allSettled([
-        axios.get('/api/predictions/latest'),
-        axios.get('/api/wards'),
-        axios.get('/api/weather/current'),
-        axios.get('/api/hospital-admissions?limit=100')
+      const [predictionsRes, wardsRes, weatherRes] = await Promise.allSettled([
+        apiService.getLatestPredictions(),
+        apiService.getWards(),
+        apiService.getCurrentWeather()
       ]);
 
       const newData = {};
 
       // Handle predictions
       if (predictionsRes.status === 'fulfilled') {
-        newData.predictions = predictionsRes.value.data.data || [];
+        newData.predictions = predictionsRes.value || [];
       } else {
         console.warn('Failed to fetch predictions:', predictionsRes.reason);
         newData.predictions = [];
@@ -43,7 +73,7 @@ function App() {
 
       // Handle wards
       if (wardsRes.status === 'fulfilled') {
-        newData.wards = wardsRes.value.data.data || [];
+        newData.wards = wardsRes.value || [];
       } else {
         console.warn('Failed to fetch wards:', wardsRes.reason);
         newData.wards = [];
@@ -51,18 +81,10 @@ function App() {
 
       // Handle weather
       if (weatherRes.status === 'fulfilled') {
-        newData.weather = weatherRes.value.data.data;
+        newData.weather = weatherRes.value;
       } else {
         console.warn('Failed to fetch weather:', weatherRes.reason);
         newData.weather = null;
-      }
-
-      // Handle hospital admissions
-      if (admissionsRes.status === 'fulfilled') {
-        newData.hospitalAdmissions = admissionsRes.value.data.data || [];
-      } else {
-        console.warn('Failed to fetch hospital admissions:', admissionsRes.reason);
-        newData.hospitalAdmissions = [];
       }
 
       setData(newData);
@@ -75,11 +97,38 @@ function App() {
     }
   };
 
+  const handleLogin = (userData) => {
+    setUser(userData);
+    setIsAuthenticated(true);
+    fetchAllData();
+  };
+
+  const handleLogout = () => {
+    clearAuth();
+    setUser(null);
+    setIsAuthenticated(false);
+    setData({
+      predictions: [],
+      wards: [],
+      weather: null
+    });
+    setCurrentView('login');
+  };
+
   const refreshData = () => {
     fetchAllData();
   };
 
-  if (loading) {
+  const switchToRegister = () => {
+    setCurrentView('register');
+  };
+
+  const switchToLogin = () => {
+    setCurrentView('login');
+  };
+
+  // Show loading spinner during initial load
+  if (loading && !isAuthenticated) {
     return (
       <div className="min-h-screen bg-gray-50 flex items-center justify-center">
         <LoadingSpinner />
@@ -87,22 +136,29 @@ function App() {
     );
   }
 
-  if (error) {
-    return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
-        <ErrorMessage
-          message={error}
-          onRetry={refreshData}
-        />
-      </div>
+  // Show authentication views if not authenticated
+  if (!isAuthenticated) {
+    return currentView === 'login' ? (
+      <Login
+        onLogin={handleLogin}
+        onSwitchToRegister={switchToRegister}
+      />
+    ) : (
+      <Register
+        onRegister={handleLogin}
+        onSwitchToLogin={switchToLogin}
+      />
     );
   }
 
+  // Show dashboard if authenticated
   return (
     <div className="min-h-screen bg-gray-50">
       <Dashboard
         data={data}
         onRefresh={refreshData}
+        user={user}
+        onLogout={handleLogout}
       />
     </div>
   );

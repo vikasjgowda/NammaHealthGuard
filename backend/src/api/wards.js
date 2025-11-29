@@ -124,7 +124,7 @@ router.get('/:wardId', async (req, res) => {
  */
 async function getWardData() {
     try {
-        const geojsonPath = path.join(__dirname, '../../../data/geospatial/bengaluru_wards_mock.geojson');
+        const geojsonPath = path.join(__dirname, '../../../data/geospatial/bengaluru_wards_real.geojson');
         const geojsonContent = await fs.readFile(geojsonPath, 'utf8');
         const geojsonData = JSON.parse(geojsonContent);
 

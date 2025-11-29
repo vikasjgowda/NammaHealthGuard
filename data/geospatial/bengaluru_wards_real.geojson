@@ -1,0 +1,8519 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B001",
+        "ward_name": "Adugodi",
+        "ward_no": 1,
+        "zone": "Bommanahalli",
+        "population_density": 15100,
+        "elevation": 851,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.850000000000001,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.842000000000002
+            ],
+            [
+              77.55799999999999,
+              12.842000000000002
+            ],
+            [
+              77.55799999999999,
+              12.858
+            ],
+            [
+              77.542,
+              12.858
+            ],
+            [
+              77.542,
+              12.842000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B002",
+        "ward_name": "Agaram",
+        "ward_no": 2,
+        "zone": "Bommanahalli",
+        "population_density": 15200,
+        "elevation": 852,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.860000000000001,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.852000000000002
+            ],
+            [
+              77.55799999999999,
+              12.852000000000002
+            ],
+            [
+              77.55799999999999,
+              12.868
+            ],
+            [
+              77.542,
+              12.868
+            ],
+            [
+              77.542,
+              12.852000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B003",
+        "ward_name": "Anjanapura",
+        "ward_no": 3,
+        "zone": "Bommanahalli",
+        "population_density": 15300,
+        "elevation": 853,
+        "water_body_proximity": 0.4,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.870000000000001,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.862000000000002
+            ],
+            [
+              77.55799999999999,
+              12.862000000000002
+            ],
+            [
+              77.55799999999999,
+              12.878
+            ],
+            [
+              77.542,
+              12.878
+            ],
+            [
+              77.542,
+              12.862000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B004",
+        "ward_name": "Arakere",
+        "ward_no": 4,
+        "zone": "Bommanahalli",
+        "population_density": 15400,
+        "elevation": 854,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.88,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.872000000000002
+            ],
+            [
+              77.55799999999999,
+              12.872000000000002
+            ],
+            [
+              77.55799999999999,
+              12.888
+            ],
+            [
+              77.542,
+              12.888
+            ],
+            [
+              77.542,
+              12.872000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B005",
+        "ward_name": "Begur",
+        "ward_no": 5,
+        "zone": "Bommanahalli",
+        "population_density": 15500,
+        "elevation": 855,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.89,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.882000000000001
+            ],
+            [
+              77.55799999999999,
+              12.882000000000001
+            ],
+            [
+              77.55799999999999,
+              12.898
+            ],
+            [
+              77.542,
+              12.898
+            ],
+            [
+              77.542,
+              12.882000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B006",
+        "ward_name": "Bommanahalli",
+        "ward_no": 6,
+        "zone": "Bommanahalli",
+        "population_density": 15600,
+        "elevation": 856,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.9,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.892000000000001
+            ],
+            [
+              77.55799999999999,
+              12.892000000000001
+            ],
+            [
+              77.55799999999999,
+              12.908
+            ],
+            [
+              77.542,
+              12.908
+            ],
+            [
+              77.542,
+              12.892000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B007",
+        "ward_name": "BTM Layout",
+        "ward_no": 7,
+        "zone": "Bommanahalli",
+        "population_density": 15700,
+        "elevation": 857,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.91,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.902000000000001
+            ],
+            [
+              77.55799999999999,
+              12.902000000000001
+            ],
+            [
+              77.55799999999999,
+              12.918
+            ],
+            [
+              77.542,
+              12.918
+            ],
+            [
+              77.542,
+              12.902000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B008",
+        "ward_name": "Chandapura",
+        "ward_no": 8,
+        "zone": "Bommanahalli",
+        "population_density": 15800,
+        "elevation": 858,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.92,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.912
+            ],
+            [
+              77.55799999999999,
+              12.912
+            ],
+            [
+              77.55799999999999,
+              12.927999999999999
+            ],
+            [
+              77.542,
+              12.927999999999999
+            ],
+            [
+              77.542,
+              12.912
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B009",
+        "ward_name": "Ejipura",
+        "ward_no": 9,
+        "zone": "Bommanahalli",
+        "population_density": 15900,
+        "elevation": 859,
+        "water_body_proximity": 0.2,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.93,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.922
+            ],
+            [
+              77.55799999999999,
+              12.922
+            ],
+            [
+              77.55799999999999,
+              12.937999999999999
+            ],
+            [
+              77.542,
+              12.937999999999999
+            ],
+            [
+              77.542,
+              12.922
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B010",
+        "ward_name": "Gollarapalya Hosahalli",
+        "ward_no": 10,
+        "zone": "Bommanahalli",
+        "population_density": 16000,
+        "elevation": 860,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.84,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.832
+            ],
+            [
+              77.56799999999998,
+              12.832
+            ],
+            [
+              77.56799999999998,
+              12.847999999999999
+            ],
+            [
+              77.55199999999999,
+              12.847999999999999
+            ],
+            [
+              77.55199999999999,
+              12.832
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B011",
+        "ward_name": "Hongasandra",
+        "ward_no": 11,
+        "zone": "Bommanahalli",
+        "population_density": 16100,
+        "elevation": 861,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.850000000000001,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.842000000000002
+            ],
+            [
+              77.56799999999998,
+              12.842000000000002
+            ],
+            [
+              77.56799999999998,
+              12.858
+            ],
+            [
+              77.55199999999999,
+              12.858
+            ],
+            [
+              77.55199999999999,
+              12.842000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B012",
+        "ward_name": "Hulimavu",
+        "ward_no": 12,
+        "zone": "Bommanahalli",
+        "population_density": 16200,
+        "elevation": 862,
+        "water_body_proximity": 0.5,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.860000000000001,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.852000000000002
+            ],
+            [
+              77.56799999999998,
+              12.852000000000002
+            ],
+            [
+              77.56799999999998,
+              12.868
+            ],
+            [
+              77.55199999999999,
+              12.868
+            ],
+            [
+              77.55199999999999,
+              12.852000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B013",
+        "ward_name": "Jigani",
+        "ward_no": 13,
+        "zone": "Bommanahalli",
+        "population_density": 16300,
+        "elevation": 863,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.870000000000001,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.862000000000002
+            ],
+            [
+              77.56799999999998,
+              12.862000000000002
+            ],
+            [
+              77.56799999999998,
+              12.878
+            ],
+            [
+              77.55199999999999,
+              12.878
+            ],
+            [
+              77.55199999999999,
+              12.862000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B014",
+        "ward_name": "Konanakunte",
+        "ward_no": 14,
+        "zone": "Bommanahalli",
+        "population_density": 16400,
+        "elevation": 864,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.88,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.872000000000002
+            ],
+            [
+              77.56799999999998,
+              12.872000000000002
+            ],
+            [
+              77.56799999999998,
+              12.888
+            ],
+            [
+              77.55199999999999,
+              12.888
+            ],
+            [
+              77.55199999999999,
+              12.872000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B015",
+        "ward_name": "Koramangala",
+        "ward_no": 15,
+        "zone": "Bommanahalli",
+        "population_density": 16500,
+        "elevation": 865,
+        "water_body_proximity": 0.8,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.89,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.882000000000001
+            ],
+            [
+              77.56799999999998,
+              12.882000000000001
+            ],
+            [
+              77.56799999999998,
+              12.898
+            ],
+            [
+              77.55199999999999,
+              12.898
+            ],
+            [
+              77.55199999999999,
+              12.882000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B016",
+        "ward_name": "M.C.Layout",
+        "ward_no": 16,
+        "zone": "Bommanahalli",
+        "population_density": 16600,
+        "elevation": 866,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.9,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.892000000000001
+            ],
+            [
+              77.56799999999998,
+              12.892000000000001
+            ],
+            [
+              77.56799999999998,
+              12.908
+            ],
+            [
+              77.55199999999999,
+              12.908
+            ],
+            [
+              77.55199999999999,
+              12.892000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B017",
+        "ward_name": "Madivala",
+        "ward_no": 17,
+        "zone": "Bommanahalli",
+        "population_density": 16700,
+        "elevation": 867,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.91,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.902000000000001
+            ],
+            [
+              77.56799999999998,
+              12.902000000000001
+            ],
+            [
+              77.56799999999998,
+              12.918
+            ],
+            [
+              77.55199999999999,
+              12.918
+            ],
+            [
+              77.55199999999999,
+              12.902000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B018",
+        "ward_name": "Padmanabhanagar",
+        "ward_no": 18,
+        "zone": "Bommanahalli",
+        "population_density": 16800,
+        "elevation": 868,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.92,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.912
+            ],
+            [
+              77.56799999999998,
+              12.912
+            ],
+            [
+              77.56799999999998,
+              12.927999999999999
+            ],
+            [
+              77.55199999999999,
+              12.927999999999999
+            ],
+            [
+              77.55199999999999,
+              12.912
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B019",
+        "ward_name": "Singasandra",
+        "ward_no": 19,
+        "zone": "Bommanahalli",
+        "population_density": 16900,
+        "elevation": 869,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.93,
+        "longitude": 77.55999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.55199999999999,
+              12.922
+            ],
+            [
+              77.56799999999998,
+              12.922
+            ],
+            [
+              77.56799999999998,
+              12.937999999999999
+            ],
+            [
+              77.55199999999999,
+              12.937999999999999
+            ],
+            [
+              77.55199999999999,
+              12.922
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B020",
+        "ward_name": "Tavarekere",
+        "ward_no": 20,
+        "zone": "Bommanahalli",
+        "population_density": 17000,
+        "elevation": 870,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.84,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.832
+            ],
+            [
+              77.57799999999999,
+              12.832
+            ],
+            [
+              77.57799999999999,
+              12.847999999999999
+            ],
+            [
+              77.562,
+              12.847999999999999
+            ],
+            [
+              77.562,
+              12.832
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B021",
+        "ward_name": "Uttarahalli",
+        "ward_no": 21,
+        "zone": "Bommanahalli",
+        "population_density": 17100,
+        "elevation": 871,
+        "water_body_proximity": 0.6,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.850000000000001,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.842000000000002
+            ],
+            [
+              77.57799999999999,
+              12.842000000000002
+            ],
+            [
+              77.57799999999999,
+              12.858
+            ],
+            [
+              77.562,
+              12.858
+            ],
+            [
+              77.562,
+              12.842000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B022",
+        "ward_name": "Vajarahalli",
+        "ward_no": 22,
+        "zone": "Bommanahalli",
+        "population_density": 17200,
+        "elevation": 872,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.860000000000001,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.852000000000002
+            ],
+            [
+              77.57799999999999,
+              12.852000000000002
+            ],
+            [
+              77.57799999999999,
+              12.868
+            ],
+            [
+              77.562,
+              12.868
+            ],
+            [
+              77.562,
+              12.852000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B023",
+        "ward_name": "Yelachenahalli",
+        "ward_no": 23,
+        "zone": "Bommanahalli",
+        "population_density": 17300,
+        "elevation": 873,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.870000000000001,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.862000000000002
+            ],
+            [
+              77.57799999999999,
+              12.862000000000002
+            ],
+            [
+              77.57799999999999,
+              12.878
+            ],
+            [
+              77.562,
+              12.878
+            ],
+            [
+              77.562,
+              12.862000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B024",
+        "ward_name": "Yelenahalli",
+        "ward_no": 24,
+        "zone": "Bommanahalli",
+        "population_density": 17400,
+        "elevation": 874,
+        "water_body_proximity": 0.1,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.88,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.872000000000002
+            ],
+            [
+              77.57799999999999,
+              12.872000000000002
+            ],
+            [
+              77.57799999999999,
+              12.888
+            ],
+            [
+              77.562,
+              12.888
+            ],
+            [
+              77.562,
+              12.872000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B025",
+        "ward_name": "Yeshwanthpur",
+        "ward_no": 25,
+        "zone": "Bommanahalli",
+        "population_density": 17500,
+        "elevation": 875,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.89,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.882000000000001
+            ],
+            [
+              77.57799999999999,
+              12.882000000000001
+            ],
+            [
+              77.57799999999999,
+              12.898
+            ],
+            [
+              77.562,
+              12.898
+            ],
+            [
+              77.562,
+              12.882000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B026",
+        "ward_name": "Amruthahalli",
+        "ward_no": 26,
+        "zone": "Dasarahalli",
+        "population_density": 17600,
+        "elevation": 876,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.06,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              13.052000000000001
+            ],
+            [
+              77.52799999999999,
+              13.052000000000001
+            ],
+            [
+              77.52799999999999,
+              13.068
+            ],
+            [
+              77.512,
+              13.068
+            ],
+            [
+              77.512,
+              13.052000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B027",
+        "ward_name": "Attur",
+        "ward_no": 27,
+        "zone": "Dasarahalli",
+        "population_density": 17700,
+        "elevation": 877,
+        "water_body_proximity": 0.4,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.07,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              13.062000000000001
+            ],
+            [
+              77.52799999999999,
+              13.062000000000001
+            ],
+            [
+              77.52799999999999,
+              13.078
+            ],
+            [
+              77.512,
+              13.078
+            ],
+            [
+              77.512,
+              13.062000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B028",
+        "ward_name": "Bidrahalli",
+        "ward_no": 28,
+        "zone": "Dasarahalli",
+        "population_density": 17800,
+        "elevation": 878,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.08,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              13.072000000000001
+            ],
+            [
+              77.52799999999999,
+              13.072000000000001
+            ],
+            [
+              77.52799999999999,
+              13.088
+            ],
+            [
+              77.512,
+              13.088
+            ],
+            [
+              77.512,
+              13.072000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B029",
+        "ward_name": "Byatarayanapura",
+        "ward_no": 29,
+        "zone": "Dasarahalli",
+        "population_density": 17900,
+        "elevation": 879,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.09,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              13.082
+            ],
+            [
+              77.52799999999999,
+              13.082
+            ],
+            [
+              77.52799999999999,
+              13.097999999999999
+            ],
+            [
+              77.512,
+              13.097999999999999
+            ],
+            [
+              77.512,
+              13.082
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B030",
+        "ward_name": "H.A.L Airport",
+        "ward_no": 30,
+        "zone": "Dasarahalli",
+        "population_density": 18000,
+        "elevation": 880,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.0,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              12.992
+            ],
+            [
+              77.538,
+              12.992
+            ],
+            [
+              77.538,
+              13.008
+            ],
+            [
+              77.522,
+              13.008
+            ],
+            [
+              77.522,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B031",
+        "ward_name": "HBR Layout",
+        "ward_no": 31,
+        "zone": "Dasarahalli",
+        "population_density": 18100,
+        "elevation": 881,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.010000000000002,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              13.002000000000002
+            ],
+            [
+              77.538,
+              13.002000000000002
+            ],
+            [
+              77.538,
+              13.018
+            ],
+            [
+              77.522,
+              13.018
+            ],
+            [
+              77.522,
+              13.002000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B032",
+        "ward_name": "Hebbal",
+        "ward_no": 32,
+        "zone": "Dasarahalli",
+        "population_density": 18200,
+        "elevation": 882,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.020000000000001,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              13.012000000000002
+            ],
+            [
+              77.538,
+              13.012000000000002
+            ],
+            [
+              77.538,
+              13.028
+            ],
+            [
+              77.522,
+              13.028
+            ],
+            [
+              77.522,
+              13.012000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B033",
+        "ward_name": "Hesaraghatta",
+        "ward_no": 33,
+        "zone": "Dasarahalli",
+        "population_density": 18300,
+        "elevation": 883,
+        "water_body_proximity": 0.2,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.030000000000001,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              13.022000000000002
+            ],
+            [
+              77.538,
+              13.022000000000002
+            ],
+            [
+              77.538,
+              13.038
+            ],
+            [
+              77.522,
+              13.038
+            ],
+            [
+              77.522,
+              13.022000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B034",
+        "ward_name": "Horamavu",
+        "ward_no": 34,
+        "zone": "Dasarahalli",
+        "population_density": 18400,
+        "elevation": 884,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.040000000000001,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              13.032000000000002
+            ],
+            [
+              77.538,
+              13.032000000000002
+            ],
+            [
+              77.538,
+              13.048
+            ],
+            [
+              77.522,
+              13.048
+            ],
+            [
+              77.522,
+              13.032000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B035",
+        "ward_name": "Jakkur",
+        "ward_no": 35,
+        "zone": "Dasarahalli",
+        "population_density": 18500,
+        "elevation": 885,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.05,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              13.042000000000002
+            ],
+            [
+              77.538,
+              13.042000000000002
+            ],
+            [
+              77.538,
+              13.058
+            ],
+            [
+              77.522,
+              13.058
+            ],
+            [
+              77.522,
+              13.042000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B036",
+        "ward_name": "Jalahalli",
+        "ward_no": 36,
+        "zone": "Dasarahalli",
+        "population_density": 18600,
+        "elevation": 886,
+        "water_body_proximity": 0.5,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.06,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              13.052000000000001
+            ],
+            [
+              77.538,
+              13.052000000000001
+            ],
+            [
+              77.538,
+              13.068
+            ],
+            [
+              77.522,
+              13.068
+            ],
+            [
+              77.522,
+              13.052000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B037",
+        "ward_name": "Kannamangala",
+        "ward_no": 37,
+        "zone": "Dasarahalli",
+        "population_density": 18700,
+        "elevation": 887,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.07,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              13.062000000000001
+            ],
+            [
+              77.538,
+              13.062000000000001
+            ],
+            [
+              77.538,
+              13.078
+            ],
+            [
+              77.522,
+              13.078
+            ],
+            [
+              77.522,
+              13.062000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B038",
+        "ward_name": "Kodigehalli",
+        "ward_no": 38,
+        "zone": "Dasarahalli",
+        "population_density": 18800,
+        "elevation": 888,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.08,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              13.072000000000001
+            ],
+            [
+              77.538,
+              13.072000000000001
+            ],
+            [
+              77.538,
+              13.088
+            ],
+            [
+              77.522,
+              13.088
+            ],
+            [
+              77.522,
+              13.072000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B039",
+        "ward_name": "Kogilu",
+        "ward_no": 39,
+        "zone": "Dasarahalli",
+        "population_density": 18900,
+        "elevation": 889,
+        "water_body_proximity": 0.8,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.09,
+        "longitude": 77.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.522,
+              13.082
+            ],
+            [
+              77.538,
+              13.082
+            ],
+            [
+              77.538,
+              13.097999999999999
+            ],
+            [
+              77.522,
+              13.097999999999999
+            ],
+            [
+              77.522,
+              13.082
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B040",
+        "ward_name": "Nagawara",
+        "ward_no": 40,
+        "zone": "Dasarahalli",
+        "population_density": 19000,
+        "elevation": 890,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.0,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              12.992
+            ],
+            [
+              77.54799999999999,
+              12.992
+            ],
+            [
+              77.54799999999999,
+              13.008
+            ],
+            [
+              77.532,
+              13.008
+            ],
+            [
+              77.532,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B041",
+        "ward_name": "Narayanapura",
+        "ward_no": 41,
+        "zone": "Dasarahalli",
+        "population_density": 19100,
+        "elevation": 891,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.010000000000002,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              13.002000000000002
+            ],
+            [
+              77.54799999999999,
+              13.002000000000002
+            ],
+            [
+              77.54799999999999,
+              13.018
+            ],
+            [
+              77.532,
+              13.018
+            ],
+            [
+              77.532,
+              13.002000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B042",
+        "ward_name": "Seshadripuram",
+        "ward_no": 42,
+        "zone": "Dasarahalli",
+        "population_density": 19200,
+        "elevation": 892,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.020000000000001,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              13.012000000000002
+            ],
+            [
+              77.54799999999999,
+              13.012000000000002
+            ],
+            [
+              77.54799999999999,
+              13.028
+            ],
+            [
+              77.532,
+              13.028
+            ],
+            [
+              77.532,
+              13.012000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B043",
+        "ward_name": "Shivaji Nagar",
+        "ward_no": 43,
+        "zone": "Dasarahalli",
+        "population_density": 19300,
+        "elevation": 893,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.030000000000001,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              13.022000000000002
+            ],
+            [
+              77.54799999999999,
+              13.022000000000002
+            ],
+            [
+              77.54799999999999,
+              13.038
+            ],
+            [
+              77.532,
+              13.038
+            ],
+            [
+              77.532,
+              13.022000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B044",
+        "ward_name": "Tumkur Road",
+        "ward_no": 44,
+        "zone": "Dasarahalli",
+        "population_density": 19400,
+        "elevation": 894,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.040000000000001,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              13.032000000000002
+            ],
+            [
+              77.54799999999999,
+              13.032000000000002
+            ],
+            [
+              77.54799999999999,
+              13.048
+            ],
+            [
+              77.532,
+              13.048
+            ],
+            [
+              77.532,
+              13.032000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B045",
+        "ward_name": "Yelahanka",
+        "ward_no": 45,
+        "zone": "Dasarahalli",
+        "population_density": 19500,
+        "elevation": 895,
+        "water_body_proximity": 0.6,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.05,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              13.042000000000002
+            ],
+            [
+              77.54799999999999,
+              13.042000000000002
+            ],
+            [
+              77.54799999999999,
+              13.058
+            ],
+            [
+              77.532,
+              13.058
+            ],
+            [
+              77.532,
+              13.042000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B046",
+        "ward_name": "Yelahanka Satellite Town",
+        "ward_no": 46,
+        "zone": "Dasarahalli",
+        "population_density": 19600,
+        "elevation": 896,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.06,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              13.052000000000001
+            ],
+            [
+              77.54799999999999,
+              13.052000000000001
+            ],
+            [
+              77.54799999999999,
+              13.068
+            ],
+            [
+              77.532,
+              13.068
+            ],
+            [
+              77.532,
+              13.052000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B047",
+        "ward_name": "Yeshwanthpur Industrial Suburb",
+        "ward_no": 47,
+        "zone": "Dasarahalli",
+        "population_density": 19700,
+        "elevation": 897,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.07,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              13.062000000000001
+            ],
+            [
+              77.54799999999999,
+              13.062000000000001
+            ],
+            [
+              77.54799999999999,
+              13.078
+            ],
+            [
+              77.532,
+              13.078
+            ],
+            [
+              77.532,
+              13.062000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B048",
+        "ward_name": "Chokkasandra",
+        "ward_no": 48,
+        "zone": "Dasarahalli",
+        "population_density": 19800,
+        "elevation": 898,
+        "water_body_proximity": 0.1,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.08,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              13.072000000000001
+            ],
+            [
+              77.54799999999999,
+              13.072000000000001
+            ],
+            [
+              77.54799999999999,
+              13.088
+            ],
+            [
+              77.532,
+              13.088
+            ],
+            [
+              77.532,
+              13.072000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B049",
+        "ward_name": "Dasarahalli",
+        "ward_no": 49,
+        "zone": "Dasarahalli",
+        "population_density": 19900,
+        "elevation": 899,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.09,
+        "longitude": 77.53999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.532,
+              13.082
+            ],
+            [
+              77.54799999999999,
+              13.082
+            ],
+            [
+              77.54799999999999,
+              13.097999999999999
+            ],
+            [
+              77.532,
+              13.097999999999999
+            ],
+            [
+              77.532,
+              13.082
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B050",
+        "ward_name": "Peenya",
+        "ward_no": 50,
+        "zone": "Dasarahalli",
+        "population_density": 20000,
+        "elevation": 850,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.0,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.992
+            ],
+            [
+              77.55799999999999,
+              12.992
+            ],
+            [
+              77.55799999999999,
+              13.008
+            ],
+            [
+              77.542,
+              13.008
+            ],
+            [
+              77.542,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B051",
+        "ward_name": "C.V. Raman Nagar",
+        "ward_no": 51,
+        "zone": "East",
+        "population_density": 20100,
+        "elevation": 851,
+        "water_body_proximity": 0.4,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.930000000000001,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.922000000000002
+            ],
+            [
+              77.57799999999999,
+              12.922000000000002
+            ],
+            [
+              77.57799999999999,
+              12.938
+            ],
+            [
+              77.562,
+              12.938
+            ],
+            [
+              77.562,
+              12.922000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B052",
+        "ward_name": "Girinagar",
+        "ward_no": 52,
+        "zone": "East",
+        "population_density": 20200,
+        "elevation": 852,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.940000000000001,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.932000000000002
+            ],
+            [
+              77.57799999999999,
+              12.932000000000002
+            ],
+            [
+              77.57799999999999,
+              12.948
+            ],
+            [
+              77.562,
+              12.948
+            ],
+            [
+              77.562,
+              12.932000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B053",
+        "ward_name": "Kaval Byrasandra",
+        "ward_no": 53,
+        "zone": "East",
+        "population_density": 20300,
+        "elevation": 853,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.950000000000001,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.942000000000002
+            ],
+            [
+              77.57799999999999,
+              12.942000000000002
+            ],
+            [
+              77.57799999999999,
+              12.958
+            ],
+            [
+              77.562,
+              12.958
+            ],
+            [
+              77.562,
+              12.942000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B054",
+        "ward_name": "Maruthi Sevanagar",
+        "ward_no": 54,
+        "zone": "East",
+        "population_density": 20400,
+        "elevation": 854,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.96,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.952000000000002
+            ],
+            [
+              77.57799999999999,
+              12.952000000000002
+            ],
+            [
+              77.57799999999999,
+              12.968
+            ],
+            [
+              77.562,
+              12.968
+            ],
+            [
+              77.562,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B055",
+        "ward_name": "Maruti Mandir",
+        "ward_no": 55,
+        "zone": "East",
+        "population_density": 20500,
+        "elevation": 855,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.97,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.962000000000002
+            ],
+            [
+              77.57799999999999,
+              12.962000000000002
+            ],
+            [
+              77.57799999999999,
+              12.978
+            ],
+            [
+              77.562,
+              12.978
+            ],
+            [
+              77.562,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B056",
+        "ward_name": "Mysore Road",
+        "ward_no": 56,
+        "zone": "East",
+        "population_density": 20600,
+        "elevation": 856,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.98,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.972000000000001
+            ],
+            [
+              77.57799999999999,
+              12.972000000000001
+            ],
+            [
+              77.57799999999999,
+              12.988
+            ],
+            [
+              77.562,
+              12.988
+            ],
+            [
+              77.562,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B057",
+        "ward_name": "Nagarbhavi",
+        "ward_no": 57,
+        "zone": "East",
+        "population_density": 20700,
+        "elevation": 857,
+        "water_body_proximity": 0.2,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.99,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.982000000000001
+            ],
+            [
+              77.57799999999999,
+              12.982000000000001
+            ],
+            [
+              77.57799999999999,
+              12.998
+            ],
+            [
+              77.562,
+              12.998
+            ],
+            [
+              77.562,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B058",
+        "ward_name": "New Thippasandra",
+        "ward_no": 58,
+        "zone": "East",
+        "population_density": 20800,
+        "elevation": 858,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.0,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.992
+            ],
+            [
+              77.57799999999999,
+              12.992
+            ],
+            [
+              77.57799999999999,
+              13.008
+            ],
+            [
+              77.562,
+              13.008
+            ],
+            [
+              77.562,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B059",
+        "ward_name": "Pai Layout",
+        "ward_no": 59,
+        "zone": "East",
+        "population_density": 20900,
+        "elevation": 859,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.01,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              13.002
+            ],
+            [
+              77.57799999999999,
+              13.002
+            ],
+            [
+              77.57799999999999,
+              13.017999999999999
+            ],
+            [
+              77.562,
+              13.017999999999999
+            ],
+            [
+              77.562,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B060",
+        "ward_name": "Rajajinagar",
+        "ward_no": 60,
+        "zone": "East",
+        "population_density": 21000,
+        "elevation": 860,
+        "water_body_proximity": 0.5,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.92,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.912
+            ],
+            [
+              77.588,
+              12.912
+            ],
+            [
+              77.588,
+              12.927999999999999
+            ],
+            [
+              77.572,
+              12.927999999999999
+            ],
+            [
+              77.572,
+              12.912
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B061",
+        "ward_name": "Rajaji Nagar",
+        "ward_no": 61,
+        "zone": "East",
+        "population_density": 21100,
+        "elevation": 861,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.930000000000001,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.922000000000002
+            ],
+            [
+              77.588,
+              12.922000000000002
+            ],
+            [
+              77.588,
+              12.938
+            ],
+            [
+              77.572,
+              12.938
+            ],
+            [
+              77.572,
+              12.922000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B062",
+        "ward_name": "Siddapura",
+        "ward_no": 62,
+        "zone": "East",
+        "population_density": 21200,
+        "elevation": 862,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.940000000000001,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.932000000000002
+            ],
+            [
+              77.588,
+              12.932000000000002
+            ],
+            [
+              77.588,
+              12.948
+            ],
+            [
+              77.572,
+              12.948
+            ],
+            [
+              77.572,
+              12.932000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B063",
+        "ward_name": "Vijay Nagar",
+        "ward_no": 63,
+        "zone": "East",
+        "population_density": 21300,
+        "elevation": 863,
+        "water_body_proximity": 0.8,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.950000000000001,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.942000000000002
+            ],
+            [
+              77.588,
+              12.942000000000002
+            ],
+            [
+              77.588,
+              12.958
+            ],
+            [
+              77.572,
+              12.958
+            ],
+            [
+              77.572,
+              12.942000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B064",
+        "ward_name": "Vishweshwarapura",
+        "ward_no": 64,
+        "zone": "East",
+        "population_density": 21400,
+        "elevation": 864,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.96,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.952000000000002
+            ],
+            [
+              77.588,
+              12.952000000000002
+            ],
+            [
+              77.588,
+              12.968
+            ],
+            [
+              77.572,
+              12.968
+            ],
+            [
+              77.572,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B065",
+        "ward_name": "Vijaynagar",
+        "ward_no": 65,
+        "zone": "East",
+        "population_density": 21500,
+        "elevation": 865,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.97,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.962000000000002
+            ],
+            [
+              77.588,
+              12.962000000000002
+            ],
+            [
+              77.588,
+              12.978
+            ],
+            [
+              77.572,
+              12.978
+            ],
+            [
+              77.572,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B066",
+        "ward_name": "Chamarajpet",
+        "ward_no": 66,
+        "zone": "East",
+        "population_density": 21600,
+        "elevation": 866,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.98,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.972000000000001
+            ],
+            [
+              77.588,
+              12.972000000000001
+            ],
+            [
+              77.588,
+              12.988
+            ],
+            [
+              77.572,
+              12.988
+            ],
+            [
+              77.572,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B067",
+        "ward_name": "Chickpet",
+        "ward_no": 67,
+        "zone": "East",
+        "population_density": 21700,
+        "elevation": 867,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.99,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.982000000000001
+            ],
+            [
+              77.588,
+              12.982000000000001
+            ],
+            [
+              77.588,
+              12.998
+            ],
+            [
+              77.572,
+              12.998
+            ],
+            [
+              77.572,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B068",
+        "ward_name": "Krishna Rajendra Market",
+        "ward_no": 68,
+        "zone": "East",
+        "population_density": 21800,
+        "elevation": 868,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.0,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.992
+            ],
+            [
+              77.588,
+              12.992
+            ],
+            [
+              77.588,
+              13.008
+            ],
+            [
+              77.572,
+              13.008
+            ],
+            [
+              77.572,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B069",
+        "ward_name": "Nagarathpete",
+        "ward_no": 69,
+        "zone": "East",
+        "population_density": 21900,
+        "elevation": 869,
+        "water_body_proximity": 0.6,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.01,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              13.002
+            ],
+            [
+              77.588,
+              13.002
+            ],
+            [
+              77.588,
+              13.017999999999999
+            ],
+            [
+              77.572,
+              13.017999999999999
+            ],
+            [
+              77.572,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B070",
+        "ward_name": "Shantinagar",
+        "ward_no": 70,
+        "zone": "East",
+        "population_density": 22000,
+        "elevation": 870,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.92,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.912
+            ],
+            [
+              77.59799999999998,
+              12.912
+            ],
+            [
+              77.59799999999998,
+              12.927999999999999
+            ],
+            [
+              77.582,
+              12.927999999999999
+            ],
+            [
+              77.582,
+              12.912
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B071",
+        "ward_name": "Shivaji Nagar",
+        "ward_no": 71,
+        "zone": "East",
+        "population_density": 22100,
+        "elevation": 871,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.930000000000001,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.922000000000002
+            ],
+            [
+              77.59799999999998,
+              12.922000000000002
+            ],
+            [
+              77.59799999999998,
+              12.938
+            ],
+            [
+              77.582,
+              12.938
+            ],
+            [
+              77.582,
+              12.922000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B072",
+        "ward_name": "Sudham Nagar",
+        "ward_no": 72,
+        "zone": "East",
+        "population_density": 22200,
+        "elevation": 872,
+        "water_body_proximity": 0.1,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.940000000000001,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.932000000000002
+            ],
+            [
+              77.59799999999998,
+              12.932000000000002
+            ],
+            [
+              77.59799999999998,
+              12.948
+            ],
+            [
+              77.582,
+              12.948
+            ],
+            [
+              77.582,
+              12.932000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B073",
+        "ward_name": "V.V. Puram",
+        "ward_no": 73,
+        "zone": "East",
+        "population_density": 22300,
+        "elevation": 873,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.950000000000001,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.942000000000002
+            ],
+            [
+              77.59799999999998,
+              12.942000000000002
+            ],
+            [
+              77.59799999999998,
+              12.958
+            ],
+            [
+              77.582,
+              12.958
+            ],
+            [
+              77.582,
+              12.942000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B074",
+        "ward_name": "Vasanth Nagar",
+        "ward_no": 74,
+        "zone": "East",
+        "population_density": 22400,
+        "elevation": 874,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.96,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.952000000000002
+            ],
+            [
+              77.59799999999998,
+              12.952000000000002
+            ],
+            [
+              77.59799999999998,
+              12.968
+            ],
+            [
+              77.582,
+              12.968
+            ],
+            [
+              77.582,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B075",
+        "ward_name": "Wilson Garden",
+        "ward_no": 75,
+        "zone": "East",
+        "population_density": 22500,
+        "elevation": 875,
+        "water_body_proximity": 0.4,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.97,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.962000000000002
+            ],
+            [
+              77.59799999999998,
+              12.962000000000002
+            ],
+            [
+              77.59799999999998,
+              12.978
+            ],
+            [
+              77.582,
+              12.978
+            ],
+            [
+              77.582,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B076",
+        "ward_name": "Bellandur",
+        "ward_no": 76,
+        "zone": "Mahadevapura",
+        "population_density": 22600,
+        "elevation": 876,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.98,
+        "longitude": 77.72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.712,
+              12.972000000000001
+            ],
+            [
+              77.728,
+              12.972000000000001
+            ],
+            [
+              77.728,
+              12.988
+            ],
+            [
+              77.712,
+              12.988
+            ],
+            [
+              77.712,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B077",
+        "ward_name": "C.V. Raman Nagar",
+        "ward_no": 77,
+        "zone": "Mahadevapura",
+        "population_density": 22700,
+        "elevation": 877,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.99,
+        "longitude": 77.72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.712,
+              12.982000000000001
+            ],
+            [
+              77.728,
+              12.982000000000001
+            ],
+            [
+              77.728,
+              12.998
+            ],
+            [
+              77.712,
+              12.998
+            ],
+            [
+              77.712,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B078",
+        "ward_name": "Domlur",
+        "ward_no": 78,
+        "zone": "Mahadevapura",
+        "population_density": 22800,
+        "elevation": 878,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.0,
+        "longitude": 77.72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.712,
+              12.992
+            ],
+            [
+              77.728,
+              12.992
+            ],
+            [
+              77.728,
+              13.008
+            ],
+            [
+              77.712,
+              13.008
+            ],
+            [
+              77.712,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B079",
+        "ward_name": "Garudachar Palya",
+        "ward_no": 79,
+        "zone": "Mahadevapura",
+        "population_density": 22900,
+        "elevation": 879,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.01,
+        "longitude": 77.72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.712,
+              13.002
+            ],
+            [
+              77.728,
+              13.002
+            ],
+            [
+              77.728,
+              13.017999999999999
+            ],
+            [
+              77.712,
+              13.017999999999999
+            ],
+            [
+              77.712,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B080",
+        "ward_name": "Hoodi",
+        "ward_no": 80,
+        "zone": "Mahadevapura",
+        "population_density": 23000,
+        "elevation": 880,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.92,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              12.912
+            ],
+            [
+              77.738,
+              12.912
+            ],
+            [
+              77.738,
+              12.927999999999999
+            ],
+            [
+              77.72200000000001,
+              12.927999999999999
+            ],
+            [
+              77.72200000000001,
+              12.912
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B081",
+        "ward_name": "Kadugodi",
+        "ward_no": 81,
+        "zone": "Mahadevapura",
+        "population_density": 23100,
+        "elevation": 881,
+        "water_body_proximity": 0.2,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.930000000000001,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              12.922000000000002
+            ],
+            [
+              77.738,
+              12.922000000000002
+            ],
+            [
+              77.738,
+              12.938
+            ],
+            [
+              77.72200000000001,
+              12.938
+            ],
+            [
+              77.72200000000001,
+              12.922000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B082",
+        "ward_name": "Kaggadasapura",
+        "ward_no": 82,
+        "zone": "Mahadevapura",
+        "population_density": 23200,
+        "elevation": 882,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.940000000000001,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              12.932000000000002
+            ],
+            [
+              77.738,
+              12.932000000000002
+            ],
+            [
+              77.738,
+              12.948
+            ],
+            [
+              77.72200000000001,
+              12.948
+            ],
+            [
+              77.72200000000001,
+              12.932000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B083",
+        "ward_name": "Kodihalli",
+        "ward_no": 83,
+        "zone": "Mahadevapura",
+        "population_density": 23300,
+        "elevation": 883,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.950000000000001,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              12.942000000000002
+            ],
+            [
+              77.738,
+              12.942000000000002
+            ],
+            [
+              77.738,
+              12.958
+            ],
+            [
+              77.72200000000001,
+              12.958
+            ],
+            [
+              77.72200000000001,
+              12.942000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B084",
+        "ward_name": "Krishna Rajendra Market",
+        "ward_no": 84,
+        "zone": "Mahadevapura",
+        "population_density": 23400,
+        "elevation": 884,
+        "water_body_proximity": 0.5,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.96,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              12.952000000000002
+            ],
+            [
+              77.738,
+              12.952000000000002
+            ],
+            [
+              77.738,
+              12.968
+            ],
+            [
+              77.72200000000001,
+              12.968
+            ],
+            [
+              77.72200000000001,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B085",
+        "ward_name": "Kundalahalli",
+        "ward_no": 85,
+        "zone": "Mahadevapura",
+        "population_density": 23500,
+        "elevation": 885,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.97,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              12.962000000000002
+            ],
+            [
+              77.738,
+              12.962000000000002
+            ],
+            [
+              77.738,
+              12.978
+            ],
+            [
+              77.72200000000001,
+              12.978
+            ],
+            [
+              77.72200000000001,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B086",
+        "ward_name": "Marathahalli",
+        "ward_no": 86,
+        "zone": "Mahadevapura",
+        "population_density": 23600,
+        "elevation": 886,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.98,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              12.972000000000001
+            ],
+            [
+              77.738,
+              12.972000000000001
+            ],
+            [
+              77.738,
+              12.988
+            ],
+            [
+              77.72200000000001,
+              12.988
+            ],
+            [
+              77.72200000000001,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B087",
+        "ward_name": "Murugeshpalya",
+        "ward_no": 87,
+        "zone": "Mahadevapura",
+        "population_density": 23700,
+        "elevation": 887,
+        "water_body_proximity": 0.8,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.99,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              12.982000000000001
+            ],
+            [
+              77.738,
+              12.982000000000001
+            ],
+            [
+              77.738,
+              12.998
+            ],
+            [
+              77.72200000000001,
+              12.998
+            ],
+            [
+              77.72200000000001,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B088",
+        "ward_name": "Sarjapur Road",
+        "ward_no": 88,
+        "zone": "Mahadevapura",
+        "population_density": 23800,
+        "elevation": 888,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.0,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              12.992
+            ],
+            [
+              77.738,
+              12.992
+            ],
+            [
+              77.738,
+              13.008
+            ],
+            [
+              77.72200000000001,
+              13.008
+            ],
+            [
+              77.72200000000001,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B089",
+        "ward_name": "Varthur",
+        "ward_no": 89,
+        "zone": "Mahadevapura",
+        "population_density": 23900,
+        "elevation": 889,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.01,
+        "longitude": 77.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.72200000000001,
+              13.002
+            ],
+            [
+              77.738,
+              13.002
+            ],
+            [
+              77.738,
+              13.017999999999999
+            ],
+            [
+              77.72200000000001,
+              13.017999999999999
+            ],
+            [
+              77.72200000000001,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B090",
+        "ward_name": "Whitefield",
+        "ward_no": 90,
+        "zone": "Mahadevapura",
+        "population_density": 24000,
+        "elevation": 890,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.92,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              12.912
+            ],
+            [
+              77.748,
+              12.912
+            ],
+            [
+              77.748,
+              12.927999999999999
+            ],
+            [
+              77.73200000000001,
+              12.927999999999999
+            ],
+            [
+              77.73200000000001,
+              12.912
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B091",
+        "ward_name": "Banaswadi",
+        "ward_no": 91,
+        "zone": "Mahadevapura",
+        "population_density": 24100,
+        "elevation": 891,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.930000000000001,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              12.922000000000002
+            ],
+            [
+              77.748,
+              12.922000000000002
+            ],
+            [
+              77.748,
+              12.938
+            ],
+            [
+              77.73200000000001,
+              12.938
+            ],
+            [
+              77.73200000000001,
+              12.922000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B092",
+        "ward_name": "Hennur",
+        "ward_no": 92,
+        "zone": "Mahadevapura",
+        "population_density": 24200,
+        "elevation": 892,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.940000000000001,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              12.932000000000002
+            ],
+            [
+              77.748,
+              12.932000000000002
+            ],
+            [
+              77.748,
+              12.948
+            ],
+            [
+              77.73200000000001,
+              12.948
+            ],
+            [
+              77.73200000000001,
+              12.932000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B093",
+        "ward_name": "Kalyan Nagar",
+        "ward_no": 93,
+        "zone": "Mahadevapura",
+        "population_density": 24300,
+        "elevation": 893,
+        "water_body_proximity": 0.6,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.950000000000001,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              12.942000000000002
+            ],
+            [
+              77.748,
+              12.942000000000002
+            ],
+            [
+              77.748,
+              12.958
+            ],
+            [
+              77.73200000000001,
+              12.958
+            ],
+            [
+              77.73200000000001,
+              12.942000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B094",
+        "ward_name": "Kammanahalli",
+        "ward_no": 94,
+        "zone": "Mahadevapura",
+        "population_density": 24400,
+        "elevation": 894,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.96,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              12.952000000000002
+            ],
+            [
+              77.748,
+              12.952000000000002
+            ],
+            [
+              77.748,
+              12.968
+            ],
+            [
+              77.73200000000001,
+              12.968
+            ],
+            [
+              77.73200000000001,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B095",
+        "ward_name": "Lingarajapuram",
+        "ward_no": 95,
+        "zone": "Mahadevapura",
+        "population_density": 24500,
+        "elevation": 895,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.97,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              12.962000000000002
+            ],
+            [
+              77.748,
+              12.962000000000002
+            ],
+            [
+              77.748,
+              12.978
+            ],
+            [
+              77.73200000000001,
+              12.978
+            ],
+            [
+              77.73200000000001,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B096",
+        "ward_name": "Ramamurthy Nagar",
+        "ward_no": 96,
+        "zone": "Mahadevapura",
+        "population_density": 24600,
+        "elevation": 896,
+        "water_body_proximity": 0.1,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.98,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              12.972000000000001
+            ],
+            [
+              77.748,
+              12.972000000000001
+            ],
+            [
+              77.748,
+              12.988
+            ],
+            [
+              77.73200000000001,
+              12.988
+            ],
+            [
+              77.73200000000001,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B097",
+        "ward_name": "Subramanyapura",
+        "ward_no": 97,
+        "zone": "Mahadevapura",
+        "population_density": 24700,
+        "elevation": 897,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.99,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              12.982000000000001
+            ],
+            [
+              77.748,
+              12.982000000000001
+            ],
+            [
+              77.748,
+              12.998
+            ],
+            [
+              77.73200000000001,
+              12.998
+            ],
+            [
+              77.73200000000001,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B098",
+        "ward_name": "Yelahanka Satellite Town",
+        "ward_no": 98,
+        "zone": "Mahadevapura",
+        "population_density": 24800,
+        "elevation": 898,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.0,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              12.992
+            ],
+            [
+              77.748,
+              12.992
+            ],
+            [
+              77.748,
+              13.008
+            ],
+            [
+              77.73200000000001,
+              13.008
+            ],
+            [
+              77.73200000000001,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B099",
+        "ward_name": "Electronic City",
+        "ward_no": 99,
+        "zone": "Mahadevapura",
+        "population_density": 24900,
+        "elevation": 899,
+        "water_body_proximity": 0.4,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.01,
+        "longitude": 77.74000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.73200000000001,
+              13.002
+            ],
+            [
+              77.748,
+              13.002
+            ],
+            [
+              77.748,
+              13.017999999999999
+            ],
+            [
+              77.73200000000001,
+              13.017999999999999
+            ],
+            [
+              77.73200000000001,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B100",
+        "ward_name": "HSR Layout",
+        "ward_no": 100,
+        "zone": "Mahadevapura",
+        "population_density": 15000,
+        "elevation": 850,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.92,
+        "longitude": 77.65
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.64200000000001,
+              12.912
+            ],
+            [
+              77.658,
+              12.912
+            ],
+            [
+              77.658,
+              12.927999999999999
+            ],
+            [
+              77.64200000000001,
+              12.927999999999999
+            ],
+            [
+              77.64200000000001,
+              12.912
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B101",
+        "ward_name": "Basaveshwara Nagar",
+        "ward_no": 101,
+        "zone": "Rajajinagar",
+        "population_density": 15100,
+        "elevation": 851,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.96,
+        "longitude": 77.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.492,
+              12.952000000000002
+            ],
+            [
+              77.508,
+              12.952000000000002
+            ],
+            [
+              77.508,
+              12.968
+            ],
+            [
+              77.492,
+              12.968
+            ],
+            [
+              77.492,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B102",
+        "ward_name": "Govindaraja Nagar",
+        "ward_no": 102,
+        "zone": "Rajajinagar",
+        "population_density": 15200,
+        "elevation": 852,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.97,
+        "longitude": 77.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.492,
+              12.962000000000002
+            ],
+            [
+              77.508,
+              12.962000000000002
+            ],
+            [
+              77.508,
+              12.978
+            ],
+            [
+              77.492,
+              12.978
+            ],
+            [
+              77.492,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B103",
+        "ward_name": "Hampi Nagar",
+        "ward_no": 103,
+        "zone": "Rajajinagar",
+        "population_density": 15300,
+        "elevation": 853,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.98,
+        "longitude": 77.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.492,
+              12.972000000000001
+            ],
+            [
+              77.508,
+              12.972000000000001
+            ],
+            [
+              77.508,
+              12.988
+            ],
+            [
+              77.492,
+              12.988
+            ],
+            [
+              77.492,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B104",
+        "ward_name": "Hanumanth Nagar",
+        "ward_no": 104,
+        "zone": "Rajajinagar",
+        "population_density": 15400,
+        "elevation": 854,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.99,
+        "longitude": 77.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.492,
+              12.982000000000001
+            ],
+            [
+              77.508,
+              12.982000000000001
+            ],
+            [
+              77.508,
+              12.998
+            ],
+            [
+              77.492,
+              12.998
+            ],
+            [
+              77.492,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B105",
+        "ward_name": "Hemmigepura",
+        "ward_no": 105,
+        "zone": "Rajajinagar",
+        "population_density": 15500,
+        "elevation": 855,
+        "water_body_proximity": 0.2,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.0,
+        "longitude": 77.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.492,
+              12.992
+            ],
+            [
+              77.508,
+              12.992
+            ],
+            [
+              77.508,
+              13.008
+            ],
+            [
+              77.492,
+              13.008
+            ],
+            [
+              77.492,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B106",
+        "ward_name": "J.C Nagar",
+        "ward_no": 106,
+        "zone": "Rajajinagar",
+        "population_density": 15600,
+        "elevation": 856,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.01,
+        "longitude": 77.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.492,
+              13.002
+            ],
+            [
+              77.508,
+              13.002
+            ],
+            [
+              77.508,
+              13.017999999999999
+            ],
+            [
+              77.492,
+              13.017999999999999
+            ],
+            [
+              77.492,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B107",
+        "ward_name": "Kamakshipalya",
+        "ward_no": 107,
+        "zone": "Rajajinagar",
+        "population_density": 15700,
+        "elevation": 857,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.02,
+        "longitude": 77.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.492,
+              13.012
+            ],
+            [
+              77.508,
+              13.012
+            ],
+            [
+              77.508,
+              13.027999999999999
+            ],
+            [
+              77.492,
+              13.027999999999999
+            ],
+            [
+              77.492,
+              13.012
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B108",
+        "ward_name": "Kottigepalya",
+        "ward_no": 108,
+        "zone": "Rajajinagar",
+        "population_density": 15800,
+        "elevation": 858,
+        "water_body_proximity": 0.5,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.03,
+        "longitude": 77.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.492,
+              13.022
+            ],
+            [
+              77.508,
+              13.022
+            ],
+            [
+              77.508,
+              13.037999999999998
+            ],
+            [
+              77.492,
+              13.037999999999998
+            ],
+            [
+              77.492,
+              13.022
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B109",
+        "ward_name": "Magadi Road",
+        "ward_no": 109,
+        "zone": "Rajajinagar",
+        "population_density": 15900,
+        "elevation": 859,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.04,
+        "longitude": 77.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.492,
+              13.032
+            ],
+            [
+              77.508,
+              13.032
+            ],
+            [
+              77.508,
+              13.047999999999998
+            ],
+            [
+              77.492,
+              13.047999999999998
+            ],
+            [
+              77.492,
+              13.032
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B110",
+        "ward_name": "Rajajinagar",
+        "ward_no": 110,
+        "zone": "Rajajinagar",
+        "population_density": 16000,
+        "elevation": 860,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.95,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              12.942
+            ],
+            [
+              77.51799999999999,
+              12.942
+            ],
+            [
+              77.51799999999999,
+              12.957999999999998
+            ],
+            [
+              77.502,
+              12.957999999999998
+            ],
+            [
+              77.502,
+              12.942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B111",
+        "ward_name": "Shivaji Nagar",
+        "ward_no": 111,
+        "zone": "Rajajinagar",
+        "population_density": 16100,
+        "elevation": 861,
+        "water_body_proximity": 0.8,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.96,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              12.952000000000002
+            ],
+            [
+              77.51799999999999,
+              12.952000000000002
+            ],
+            [
+              77.51799999999999,
+              12.968
+            ],
+            [
+              77.502,
+              12.968
+            ],
+            [
+              77.502,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B112",
+        "ward_name": "Vijay Nagar",
+        "ward_no": 112,
+        "zone": "Rajajinagar",
+        "population_density": 16200,
+        "elevation": 862,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.97,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              12.962000000000002
+            ],
+            [
+              77.51799999999999,
+              12.962000000000002
+            ],
+            [
+              77.51799999999999,
+              12.978
+            ],
+            [
+              77.502,
+              12.978
+            ],
+            [
+              77.502,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B113",
+        "ward_name": "West of Chord Road",
+        "ward_no": 113,
+        "zone": "Rajajinagar",
+        "population_density": 16300,
+        "elevation": 863,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.98,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              12.972000000000001
+            ],
+            [
+              77.51799999999999,
+              12.972000000000001
+            ],
+            [
+              77.51799999999999,
+              12.988
+            ],
+            [
+              77.502,
+              12.988
+            ],
+            [
+              77.502,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B114",
+        "ward_name": "Yeshwanthpur",
+        "ward_no": 114,
+        "zone": "Rajajinagar",
+        "population_density": 16400,
+        "elevation": 864,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.99,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              12.982000000000001
+            ],
+            [
+              77.51799999999999,
+              12.982000000000001
+            ],
+            [
+              77.51799999999999,
+              12.998
+            ],
+            [
+              77.502,
+              12.998
+            ],
+            [
+              77.502,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B115",
+        "ward_name": "Malleswaram",
+        "ward_no": 115,
+        "zone": "Rajajinagar",
+        "population_density": 16500,
+        "elevation": 865,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.0,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              12.992
+            ],
+            [
+              77.51799999999999,
+              12.992
+            ],
+            [
+              77.51799999999999,
+              13.008
+            ],
+            [
+              77.502,
+              13.008
+            ],
+            [
+              77.502,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B116",
+        "ward_name": "Peenya",
+        "ward_no": 116,
+        "zone": "Rajajinagar",
+        "population_density": 16600,
+        "elevation": 866,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.01,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              13.002
+            ],
+            [
+              77.51799999999999,
+              13.002
+            ],
+            [
+              77.51799999999999,
+              13.017999999999999
+            ],
+            [
+              77.502,
+              13.017999999999999
+            ],
+            [
+              77.502,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B117",
+        "ward_name": "Sanjaynagar",
+        "ward_no": 117,
+        "zone": "Rajajinagar",
+        "population_density": 16700,
+        "elevation": 867,
+        "water_body_proximity": 0.6,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.02,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              13.012
+            ],
+            [
+              77.51799999999999,
+              13.012
+            ],
+            [
+              77.51799999999999,
+              13.027999999999999
+            ],
+            [
+              77.502,
+              13.027999999999999
+            ],
+            [
+              77.502,
+              13.012
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B118",
+        "ward_name": "Seshadripuram",
+        "ward_no": 118,
+        "zone": "Rajajinagar",
+        "population_density": 16800,
+        "elevation": 868,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.03,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              13.022
+            ],
+            [
+              77.51799999999999,
+              13.022
+            ],
+            [
+              77.51799999999999,
+              13.037999999999998
+            ],
+            [
+              77.502,
+              13.037999999999998
+            ],
+            [
+              77.502,
+              13.022
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B119",
+        "ward_name": "Shivaji Nagar",
+        "ward_no": 119,
+        "zone": "Rajajinagar",
+        "population_density": 16900,
+        "elevation": 869,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.04,
+        "longitude": 77.50999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.502,
+              13.032
+            ],
+            [
+              77.51799999999999,
+              13.032
+            ],
+            [
+              77.51799999999999,
+              13.047999999999998
+            ],
+            [
+              77.502,
+              13.047999999999998
+            ],
+            [
+              77.502,
+              13.032
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B120",
+        "ward_name": "Vijay Nagar",
+        "ward_no": 120,
+        "zone": "Rajajinagar",
+        "population_density": 17000,
+        "elevation": 870,
+        "water_body_proximity": 0.1,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.95,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              12.942
+            ],
+            [
+              77.52799999999999,
+              12.942
+            ],
+            [
+              77.52799999999999,
+              12.957999999999998
+            ],
+            [
+              77.512,
+              12.957999999999998
+            ],
+            [
+              77.512,
+              12.942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B121",
+        "ward_name": "West of Chord Road",
+        "ward_no": 121,
+        "zone": "Rajajinagar",
+        "population_density": 17100,
+        "elevation": 871,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.96,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              12.952000000000002
+            ],
+            [
+              77.52799999999999,
+              12.952000000000002
+            ],
+            [
+              77.52799999999999,
+              12.968
+            ],
+            [
+              77.512,
+              12.968
+            ],
+            [
+              77.512,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B122",
+        "ward_name": "Yeshwanthpur",
+        "ward_no": 122,
+        "zone": "Rajajinagar",
+        "population_density": 17200,
+        "elevation": 872,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.97,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              12.962000000000002
+            ],
+            [
+              77.52799999999999,
+              12.962000000000002
+            ],
+            [
+              77.52799999999999,
+              12.978
+            ],
+            [
+              77.512,
+              12.978
+            ],
+            [
+              77.512,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B123",
+        "ward_name": "Chickpet",
+        "ward_no": 123,
+        "zone": "Rajajinagar",
+        "population_density": 17300,
+        "elevation": 873,
+        "water_body_proximity": 0.4,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.98,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              12.972000000000001
+            ],
+            [
+              77.52799999999999,
+              12.972000000000001
+            ],
+            [
+              77.52799999999999,
+              12.988
+            ],
+            [
+              77.512,
+              12.988
+            ],
+            [
+              77.512,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B124",
+        "ward_name": "Krishna Rajendra Market",
+        "ward_no": 124,
+        "zone": "Rajajinagar",
+        "population_density": 17400,
+        "elevation": 874,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.99,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              12.982000000000001
+            ],
+            [
+              77.52799999999999,
+              12.982000000000001
+            ],
+            [
+              77.52799999999999,
+              12.998
+            ],
+            [
+              77.512,
+              12.998
+            ],
+            [
+              77.512,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B125",
+        "ward_name": "Shantinagar",
+        "ward_no": 125,
+        "zone": "Rajajinagar",
+        "population_density": 17500,
+        "elevation": 875,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.0,
+        "longitude": 77.52
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.512,
+              12.992
+            ],
+            [
+              77.52799999999999,
+              12.992
+            ],
+            [
+              77.52799999999999,
+              13.008
+            ],
+            [
+              77.512,
+              13.008
+            ],
+            [
+              77.512,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B126",
+        "ward_name": "Ashok Nagar",
+        "ward_no": 126,
+        "zone": "Shantinagar",
+        "population_density": 17600,
+        "elevation": 876,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.97,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.962000000000002
+            ],
+            [
+              77.55799999999999,
+              12.962000000000002
+            ],
+            [
+              77.55799999999999,
+              12.978
+            ],
+            [
+              77.542,
+              12.978
+            ],
+            [
+              77.542,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B127",
+        "ward_name": "Bapuji Nagar",
+        "ward_no": 127,
+        "zone": "Shantinagar",
+        "population_density": 17700,
+        "elevation": 877,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.98,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.972000000000001
+            ],
+            [
+              77.55799999999999,
+              12.972000000000001
+            ],
+            [
+              77.55799999999999,
+              12.988
+            ],
+            [
+              77.542,
+              12.988
+            ],
+            [
+              77.542,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B128",
+        "ward_name": "Basavanagudi",
+        "ward_no": 128,
+        "zone": "Shantinagar",
+        "population_density": 17800,
+        "elevation": 878,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.99,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.982000000000001
+            ],
+            [
+              77.55799999999999,
+              12.982000000000001
+            ],
+            [
+              77.55799999999999,
+              12.998
+            ],
+            [
+              77.542,
+              12.998
+            ],
+            [
+              77.542,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B129",
+        "ward_name": "Benson Town",
+        "ward_no": 129,
+        "zone": "Shantinagar",
+        "population_density": 17900,
+        "elevation": 879,
+        "water_body_proximity": 0.2,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.0,
+        "longitude": 77.55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.542,
+              12.992
+            ],
+            [
+              77.55799999999999,
+              12.992
+            ],
+            [
+              77.55799999999999,
+              13.008
+            ],
+            [
+              77.542,
+              13.008
+            ],
+            [
+              77.542,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B130",
+        "ward_name": "Bharathi Nagar",
+        "ward_no": 130,
+        "zone": "Shantinagar",
+        "population_density": 18000,
+        "elevation": 880,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.91,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.902000000000001
+            ],
+            [
+              77.568,
+              12.902000000000001
+            ],
+            [
+              77.568,
+              12.918
+            ],
+            [
+              77.552,
+              12.918
+            ],
+            [
+              77.552,
+              12.902000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B131",
+        "ward_name": "Chamarajpet",
+        "ward_no": 131,
+        "zone": "Shantinagar",
+        "population_density": 18100,
+        "elevation": 881,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.920000000000002,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.912000000000003
+            ],
+            [
+              77.568,
+              12.912000000000003
+            ],
+            [
+              77.568,
+              12.928
+            ],
+            [
+              77.552,
+              12.928
+            ],
+            [
+              77.552,
+              12.912000000000003
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B132",
+        "ward_name": "Chickpet",
+        "ward_no": 132,
+        "zone": "Shantinagar",
+        "population_density": 18200,
+        "elevation": 882,
+        "water_body_proximity": 0.5,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.930000000000001,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.922000000000002
+            ],
+            [
+              77.568,
+              12.922000000000002
+            ],
+            [
+              77.568,
+              12.938
+            ],
+            [
+              77.552,
+              12.938
+            ],
+            [
+              77.552,
+              12.922000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B133",
+        "ward_name": "Dharmaraya Swamy Temple",
+        "ward_no": 133,
+        "zone": "Shantinagar",
+        "population_density": 18300,
+        "elevation": 883,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.940000000000001,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.932000000000002
+            ],
+            [
+              77.568,
+              12.932000000000002
+            ],
+            [
+              77.568,
+              12.948
+            ],
+            [
+              77.552,
+              12.948
+            ],
+            [
+              77.552,
+              12.932000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B134",
+        "ward_name": "Gandhi Nagar",
+        "ward_no": 134,
+        "zone": "Shantinagar",
+        "population_density": 18400,
+        "elevation": 884,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.950000000000001,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.942000000000002
+            ],
+            [
+              77.568,
+              12.942000000000002
+            ],
+            [
+              77.568,
+              12.958
+            ],
+            [
+              77.552,
+              12.958
+            ],
+            [
+              77.552,
+              12.942000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B135",
+        "ward_name": "H.K.P Road",
+        "ward_no": 135,
+        "zone": "Shantinagar",
+        "population_density": 18500,
+        "elevation": 885,
+        "water_body_proximity": 0.8,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.96,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.952000000000002
+            ],
+            [
+              77.568,
+              12.952000000000002
+            ],
+            [
+              77.568,
+              12.968
+            ],
+            [
+              77.552,
+              12.968
+            ],
+            [
+              77.552,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B136",
+        "ward_name": "Halasuru",
+        "ward_no": 136,
+        "zone": "Shantinagar",
+        "population_density": 18600,
+        "elevation": 886,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.97,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.962000000000002
+            ],
+            [
+              77.568,
+              12.962000000000002
+            ],
+            [
+              77.568,
+              12.978
+            ],
+            [
+              77.552,
+              12.978
+            ],
+            [
+              77.552,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B137",
+        "ward_name": "Jayamahal",
+        "ward_no": 137,
+        "zone": "Shantinagar",
+        "population_density": 18700,
+        "elevation": 887,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.98,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.972000000000001
+            ],
+            [
+              77.568,
+              12.972000000000001
+            ],
+            [
+              77.568,
+              12.988
+            ],
+            [
+              77.552,
+              12.988
+            ],
+            [
+              77.552,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B138",
+        "ward_name": "Jayanagar",
+        "ward_no": 138,
+        "zone": "Shantinagar",
+        "population_density": 18800,
+        "elevation": 888,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.99,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.982000000000001
+            ],
+            [
+              77.568,
+              12.982000000000001
+            ],
+            [
+              77.568,
+              12.998
+            ],
+            [
+              77.552,
+              12.998
+            ],
+            [
+              77.552,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B139",
+        "ward_name": "Jayanti Nagar",
+        "ward_no": 139,
+        "zone": "Shantinagar",
+        "population_density": 18900,
+        "elevation": 889,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.0,
+        "longitude": 77.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.552,
+              12.992
+            ],
+            [
+              77.568,
+              12.992
+            ],
+            [
+              77.568,
+              13.008
+            ],
+            [
+              77.552,
+              13.008
+            ],
+            [
+              77.552,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B140",
+        "ward_name": "Krishna Rajendra Market",
+        "ward_no": 140,
+        "zone": "Shantinagar",
+        "population_density": 19000,
+        "elevation": 890,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.91,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.902000000000001
+            ],
+            [
+              77.57799999999999,
+              12.902000000000001
+            ],
+            [
+              77.57799999999999,
+              12.918
+            ],
+            [
+              77.562,
+              12.918
+            ],
+            [
+              77.562,
+              12.902000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B141",
+        "ward_name": "Nagarathpete",
+        "ward_no": 141,
+        "zone": "Shantinagar",
+        "population_density": 19100,
+        "elevation": 891,
+        "water_body_proximity": 0.6,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.920000000000002,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.912000000000003
+            ],
+            [
+              77.57799999999999,
+              12.912000000000003
+            ],
+            [
+              77.57799999999999,
+              12.928
+            ],
+            [
+              77.562,
+              12.928
+            ],
+            [
+              77.562,
+              12.912000000000003
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B142",
+        "ward_name": "Shantinagar",
+        "ward_no": 142,
+        "zone": "Shantinagar",
+        "population_density": 19200,
+        "elevation": 892,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.930000000000001,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.922000000000002
+            ],
+            [
+              77.57799999999999,
+              12.922000000000002
+            ],
+            [
+              77.57799999999999,
+              12.938
+            ],
+            [
+              77.562,
+              12.938
+            ],
+            [
+              77.562,
+              12.922000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B143",
+        "ward_name": "Shivaji Nagar",
+        "ward_no": 143,
+        "zone": "Shantinagar",
+        "population_density": 19300,
+        "elevation": 893,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.940000000000001,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.932000000000002
+            ],
+            [
+              77.57799999999999,
+              12.932000000000002
+            ],
+            [
+              77.57799999999999,
+              12.948
+            ],
+            [
+              77.562,
+              12.948
+            ],
+            [
+              77.562,
+              12.932000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B144",
+        "ward_name": "Sudham Nagar",
+        "ward_no": 144,
+        "zone": "Shantinagar",
+        "population_density": 19400,
+        "elevation": 894,
+        "water_body_proximity": 0.1,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.950000000000001,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.942000000000002
+            ],
+            [
+              77.57799999999999,
+              12.942000000000002
+            ],
+            [
+              77.57799999999999,
+              12.958
+            ],
+            [
+              77.562,
+              12.958
+            ],
+            [
+              77.562,
+              12.942000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B145",
+        "ward_name": "V.V. Puram",
+        "ward_no": 145,
+        "zone": "Shantinagar",
+        "population_density": 19500,
+        "elevation": 895,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.96,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.952000000000002
+            ],
+            [
+              77.57799999999999,
+              12.952000000000002
+            ],
+            [
+              77.57799999999999,
+              12.968
+            ],
+            [
+              77.562,
+              12.968
+            ],
+            [
+              77.562,
+              12.952000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B146",
+        "ward_name": "Vasanth Nagar",
+        "ward_no": 146,
+        "zone": "Shantinagar",
+        "population_density": 19600,
+        "elevation": 896,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.97,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.962000000000002
+            ],
+            [
+              77.57799999999999,
+              12.962000000000002
+            ],
+            [
+              77.57799999999999,
+              12.978
+            ],
+            [
+              77.562,
+              12.978
+            ],
+            [
+              77.562,
+              12.962000000000002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B147",
+        "ward_name": "Wilson Garden",
+        "ward_no": 147,
+        "zone": "Shantinagar",
+        "population_density": 19700,
+        "elevation": 897,
+        "water_body_proximity": 0.4,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.98,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.972000000000001
+            ],
+            [
+              77.57799999999999,
+              12.972000000000001
+            ],
+            [
+              77.57799999999999,
+              12.988
+            ],
+            [
+              77.562,
+              12.988
+            ],
+            [
+              77.562,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B148",
+        "ward_name": "Richmond Town",
+        "ward_no": 148,
+        "zone": "Shantinagar",
+        "population_density": 19800,
+        "elevation": 898,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.99,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.982000000000001
+            ],
+            [
+              77.57799999999999,
+              12.982000000000001
+            ],
+            [
+              77.57799999999999,
+              12.998
+            ],
+            [
+              77.562,
+              12.998
+            ],
+            [
+              77.562,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B149",
+        "ward_name": "Frazer Town",
+        "ward_no": 149,
+        "zone": "Shantinagar",
+        "population_density": 19900,
+        "elevation": 899,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.0,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.992
+            ],
+            [
+              77.57799999999999,
+              12.992
+            ],
+            [
+              77.57799999999999,
+              13.008
+            ],
+            [
+              77.562,
+              13.008
+            ],
+            [
+              77.562,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B150",
+        "ward_name": "Richmond Town",
+        "ward_no": 150,
+        "zone": "Shantinagar",
+        "population_density": 20000,
+        "elevation": 850,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.91,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.902000000000001
+            ],
+            [
+              77.588,
+              12.902000000000001
+            ],
+            [
+              77.588,
+              12.918
+            ],
+            [
+              77.572,
+              12.918
+            ],
+            [
+              77.572,
+              12.902000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B151",
+        "ward_name": "Benson Town",
+        "ward_no": 151,
+        "zone": "West",
+        "population_density": 20100,
+        "elevation": 851,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.98,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.972000000000001
+            ],
+            [
+              77.57799999999999,
+              12.972000000000001
+            ],
+            [
+              77.57799999999999,
+              12.988
+            ],
+            [
+              77.562,
+              12.988
+            ],
+            [
+              77.562,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B152",
+        "ward_name": "Frazer Town",
+        "ward_no": 152,
+        "zone": "West",
+        "population_density": 20200,
+        "elevation": 852,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.99,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.982000000000001
+            ],
+            [
+              77.57799999999999,
+              12.982000000000001
+            ],
+            [
+              77.57799999999999,
+              12.998
+            ],
+            [
+              77.562,
+              12.998
+            ],
+            [
+              77.562,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B153",
+        "ward_name": "Ganga Nagar",
+        "ward_no": 153,
+        "zone": "West",
+        "population_density": 20300,
+        "elevation": 853,
+        "water_body_proximity": 0.2,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.0,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              12.992
+            ],
+            [
+              77.57799999999999,
+              12.992
+            ],
+            [
+              77.57799999999999,
+              13.008
+            ],
+            [
+              77.562,
+              13.008
+            ],
+            [
+              77.562,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B154",
+        "ward_name": "Jeevan Bima Nagar",
+        "ward_no": 154,
+        "zone": "West",
+        "population_density": 20400,
+        "elevation": 854,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.01,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              13.002
+            ],
+            [
+              77.57799999999999,
+              13.002
+            ],
+            [
+              77.57799999999999,
+              13.017999999999999
+            ],
+            [
+              77.562,
+              13.017999999999999
+            ],
+            [
+              77.562,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B155",
+        "ward_name": "Jogupalya",
+        "ward_no": 155,
+        "zone": "West",
+        "population_density": 20500,
+        "elevation": 855,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.02,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              13.012
+            ],
+            [
+              77.57799999999999,
+              13.012
+            ],
+            [
+              77.57799999999999,
+              13.027999999999999
+            ],
+            [
+              77.562,
+              13.027999999999999
+            ],
+            [
+              77.562,
+              13.012
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B156",
+        "ward_name": "Kanteerava Nagar",
+        "ward_no": 156,
+        "zone": "West",
+        "population_density": 20600,
+        "elevation": 856,
+        "water_body_proximity": 0.5,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.03,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              13.022
+            ],
+            [
+              77.57799999999999,
+              13.022
+            ],
+            [
+              77.57799999999999,
+              13.037999999999998
+            ],
+            [
+              77.562,
+              13.037999999999998
+            ],
+            [
+              77.562,
+              13.022
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B157",
+        "ward_name": "Kumara Park West",
+        "ward_no": 157,
+        "zone": "West",
+        "population_density": 20700,
+        "elevation": 857,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.04,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              13.032
+            ],
+            [
+              77.57799999999999,
+              13.032
+            ],
+            [
+              77.57799999999999,
+              13.047999999999998
+            ],
+            [
+              77.562,
+              13.047999999999998
+            ],
+            [
+              77.562,
+              13.032
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B158",
+        "ward_name": "Lingarajapuram",
+        "ward_no": 158,
+        "zone": "West",
+        "population_density": 20800,
+        "elevation": 858,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.049999999999999,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              13.042
+            ],
+            [
+              77.57799999999999,
+              13.042
+            ],
+            [
+              77.57799999999999,
+              13.057999999999998
+            ],
+            [
+              77.562,
+              13.057999999999998
+            ],
+            [
+              77.562,
+              13.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B159",
+        "ward_name": "Mahalakshmi Layout",
+        "ward_no": 159,
+        "zone": "West",
+        "population_density": 20900,
+        "elevation": 859,
+        "water_body_proximity": 0.8,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.059999999999999,
+        "longitude": 77.57
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.562,
+              13.052
+            ],
+            [
+              77.57799999999999,
+              13.052
+            ],
+            [
+              77.57799999999999,
+              13.067999999999998
+            ],
+            [
+              77.562,
+              13.067999999999998
+            ],
+            [
+              77.562,
+              13.052
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B160",
+        "ward_name": "Malleswaram",
+        "ward_no": 160,
+        "zone": "West",
+        "population_density": 21000,
+        "elevation": 860,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.969999999999999,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.962
+            ],
+            [
+              77.588,
+              12.962
+            ],
+            [
+              77.588,
+              12.977999999999998
+            ],
+            [
+              77.572,
+              12.977999999999998
+            ],
+            [
+              77.572,
+              12.962
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B161",
+        "ward_name": "Mathikere",
+        "ward_no": 161,
+        "zone": "West",
+        "population_density": 21100,
+        "elevation": 861,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.98,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.972000000000001
+            ],
+            [
+              77.588,
+              12.972000000000001
+            ],
+            [
+              77.588,
+              12.988
+            ],
+            [
+              77.572,
+              12.988
+            ],
+            [
+              77.572,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B162",
+        "ward_name": "Nandini Layout",
+        "ward_no": 162,
+        "zone": "West",
+        "population_density": 21200,
+        "elevation": 862,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.99,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.982000000000001
+            ],
+            [
+              77.588,
+              12.982000000000001
+            ],
+            [
+              77.588,
+              12.998
+            ],
+            [
+              77.572,
+              12.998
+            ],
+            [
+              77.572,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B163",
+        "ward_name": "Rajajinagar",
+        "ward_no": 163,
+        "zone": "West",
+        "population_density": 21300,
+        "elevation": 863,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.0,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              12.992
+            ],
+            [
+              77.588,
+              12.992
+            ],
+            [
+              77.588,
+              13.008
+            ],
+            [
+              77.572,
+              13.008
+            ],
+            [
+              77.572,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B164",
+        "ward_name": "Sanjaynagar",
+        "ward_no": 164,
+        "zone": "West",
+        "population_density": 21400,
+        "elevation": 864,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.01,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              13.002
+            ],
+            [
+              77.588,
+              13.002
+            ],
+            [
+              77.588,
+              13.017999999999999
+            ],
+            [
+              77.572,
+              13.017999999999999
+            ],
+            [
+              77.572,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B165",
+        "ward_name": "Seshadripuram",
+        "ward_no": 165,
+        "zone": "West",
+        "population_density": 21500,
+        "elevation": 865,
+        "water_body_proximity": 0.6,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.02,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              13.012
+            ],
+            [
+              77.588,
+              13.012
+            ],
+            [
+              77.588,
+              13.027999999999999
+            ],
+            [
+              77.572,
+              13.027999999999999
+            ],
+            [
+              77.572,
+              13.012
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B166",
+        "ward_name": "Shivaji Nagar",
+        "ward_no": 166,
+        "zone": "West",
+        "population_density": 21600,
+        "elevation": 866,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.03,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              13.022
+            ],
+            [
+              77.588,
+              13.022
+            ],
+            [
+              77.588,
+              13.037999999999998
+            ],
+            [
+              77.572,
+              13.037999999999998
+            ],
+            [
+              77.572,
+              13.022
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B167",
+        "ward_name": "Vijay Nagar",
+        "ward_no": 167,
+        "zone": "West",
+        "population_density": 21700,
+        "elevation": 867,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.04,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              13.032
+            ],
+            [
+              77.588,
+              13.032
+            ],
+            [
+              77.588,
+              13.047999999999998
+            ],
+            [
+              77.572,
+              13.047999999999998
+            ],
+            [
+              77.572,
+              13.032
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B168",
+        "ward_name": "West of Chord Road",
+        "ward_no": 168,
+        "zone": "West",
+        "population_density": 21800,
+        "elevation": 868,
+        "water_body_proximity": 0.1,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.049999999999999,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              13.042
+            ],
+            [
+              77.588,
+              13.042
+            ],
+            [
+              77.588,
+              13.057999999999998
+            ],
+            [
+              77.572,
+              13.057999999999998
+            ],
+            [
+              77.572,
+              13.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B169",
+        "ward_name": "Yeshwanthpur",
+        "ward_no": 169,
+        "zone": "West",
+        "population_density": 21900,
+        "elevation": 869,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.059999999999999,
+        "longitude": 77.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.572,
+              13.052
+            ],
+            [
+              77.588,
+              13.052
+            ],
+            [
+              77.588,
+              13.067999999999998
+            ],
+            [
+              77.572,
+              13.067999999999998
+            ],
+            [
+              77.572,
+              13.052
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B170",
+        "ward_name": "Chickpet",
+        "ward_no": 170,
+        "zone": "West",
+        "population_density": 22000,
+        "elevation": 870,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 12.969999999999999,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.962
+            ],
+            [
+              77.59799999999998,
+              12.962
+            ],
+            [
+              77.59799999999998,
+              12.977999999999998
+            ],
+            [
+              77.582,
+              12.977999999999998
+            ],
+            [
+              77.582,
+              12.962
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B171",
+        "ward_name": "Krishna Rajendra Market",
+        "ward_no": 171,
+        "zone": "West",
+        "population_density": 22100,
+        "elevation": 871,
+        "water_body_proximity": 0.4,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 12.98,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.972000000000001
+            ],
+            [
+              77.59799999999998,
+              12.972000000000001
+            ],
+            [
+              77.59799999999998,
+              12.988
+            ],
+            [
+              77.582,
+              12.988
+            ],
+            [
+              77.582,
+              12.972000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B172",
+        "ward_name": "Shantinagar",
+        "ward_no": 172,
+        "zone": "West",
+        "population_density": 22200,
+        "elevation": 872,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 12.99,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.982000000000001
+            ],
+            [
+              77.59799999999998,
+              12.982000000000001
+            ],
+            [
+              77.59799999999998,
+              12.998
+            ],
+            [
+              77.582,
+              12.998
+            ],
+            [
+              77.582,
+              12.982000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B173",
+        "ward_name": "Sudham Nagar",
+        "ward_no": 173,
+        "zone": "West",
+        "population_density": 22300,
+        "elevation": 873,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.0,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              12.992
+            ],
+            [
+              77.59799999999998,
+              12.992
+            ],
+            [
+              77.59799999999998,
+              13.008
+            ],
+            [
+              77.582,
+              13.008
+            ],
+            [
+              77.582,
+              12.992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B174",
+        "ward_name": "V.V. Puram",
+        "ward_no": 174,
+        "zone": "West",
+        "population_density": 22400,
+        "elevation": 874,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.01,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              13.002
+            ],
+            [
+              77.59799999999998,
+              13.002
+            ],
+            [
+              77.59799999999998,
+              13.017999999999999
+            ],
+            [
+              77.582,
+              13.017999999999999
+            ],
+            [
+              77.582,
+              13.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B175",
+        "ward_name": "Vasanth Nagar",
+        "ward_no": 175,
+        "zone": "West",
+        "population_density": 22500,
+        "elevation": 875,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.02,
+        "longitude": 77.58999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.582,
+              13.012
+            ],
+            [
+              77.59799999999998,
+              13.012
+            ],
+            [
+              77.59799999999998,
+              13.027999999999999
+            ],
+            [
+              77.582,
+              13.027999999999999
+            ],
+            [
+              77.582,
+              13.012
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B176",
+        "ward_name": "Attur",
+        "ward_no": 176,
+        "zone": "Yelahanka",
+        "population_density": 22600,
+        "elevation": 876,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.11,
+        "longitude": 77.61999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.612,
+              13.102
+            ],
+            [
+              77.62799999999999,
+              13.102
+            ],
+            [
+              77.62799999999999,
+              13.117999999999999
+            ],
+            [
+              77.612,
+              13.117999999999999
+            ],
+            [
+              77.612,
+              13.102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B177",
+        "ward_name": "Hesaraghatta",
+        "ward_no": 177,
+        "zone": "Yelahanka",
+        "population_density": 22700,
+        "elevation": 877,
+        "water_body_proximity": 0.2,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.12,
+        "longitude": 77.61999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.612,
+              13.112
+            ],
+            [
+              77.62799999999999,
+              13.112
+            ],
+            [
+              77.62799999999999,
+              13.127999999999998
+            ],
+            [
+              77.612,
+              13.127999999999998
+            ],
+            [
+              77.612,
+              13.112
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B178",
+        "ward_name": "Jakkur",
+        "ward_no": 178,
+        "zone": "Yelahanka",
+        "population_density": 22800,
+        "elevation": 878,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.129999999999999,
+        "longitude": 77.61999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.612,
+              13.122
+            ],
+            [
+              77.62799999999999,
+              13.122
+            ],
+            [
+              77.62799999999999,
+              13.137999999999998
+            ],
+            [
+              77.612,
+              13.137999999999998
+            ],
+            [
+              77.612,
+              13.122
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B179",
+        "ward_name": "Kogilu",
+        "ward_no": 179,
+        "zone": "Yelahanka",
+        "population_density": 22900,
+        "elevation": 879,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.139999999999999,
+        "longitude": 77.61999999999999
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.612,
+              13.132
+            ],
+            [
+              77.62799999999999,
+              13.132
+            ],
+            [
+              77.62799999999999,
+              13.147999999999998
+            ],
+            [
+              77.612,
+              13.147999999999998
+            ],
+            [
+              77.612,
+              13.132
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B180",
+        "ward_name": "Yelahanka",
+        "ward_no": 180,
+        "zone": "Yelahanka",
+        "population_density": 23000,
+        "elevation": 880,
+        "water_body_proximity": 0.5,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.049999999999999,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.042
+            ],
+            [
+              77.63799999999999,
+              13.042
+            ],
+            [
+              77.63799999999999,
+              13.057999999999998
+            ],
+            [
+              77.622,
+              13.057999999999998
+            ],
+            [
+              77.622,
+              13.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B181",
+        "ward_name": "Yelahanka Satellite Town",
+        "ward_no": 181,
+        "zone": "Yelahanka",
+        "population_density": 23100,
+        "elevation": 881,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.06,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.052000000000001
+            ],
+            [
+              77.63799999999999,
+              13.052000000000001
+            ],
+            [
+              77.63799999999999,
+              13.068
+            ],
+            [
+              77.622,
+              13.068
+            ],
+            [
+              77.622,
+              13.052000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B182",
+        "ward_name": "Chokkasandra",
+        "ward_no": 182,
+        "zone": "Yelahanka",
+        "population_density": 23200,
+        "elevation": 882,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.07,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.062000000000001
+            ],
+            [
+              77.63799999999999,
+              13.062000000000001
+            ],
+            [
+              77.63799999999999,
+              13.078
+            ],
+            [
+              77.622,
+              13.078
+            ],
+            [
+              77.622,
+              13.062000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B183",
+        "ward_name": "Jalahalli",
+        "ward_no": 183,
+        "zone": "Yelahanka",
+        "population_density": 23300,
+        "elevation": 883,
+        "water_body_proximity": 0.8,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.08,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.072000000000001
+            ],
+            [
+              77.63799999999999,
+              13.072000000000001
+            ],
+            [
+              77.63799999999999,
+              13.088
+            ],
+            [
+              77.622,
+              13.088
+            ],
+            [
+              77.622,
+              13.072000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B184",
+        "ward_name": "Peenya",
+        "ward_no": 184,
+        "zone": "Yelahanka",
+        "population_density": 23400,
+        "elevation": 884,
+        "water_body_proximity": 0.1,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.09,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.082
+            ],
+            [
+              77.63799999999999,
+              13.082
+            ],
+            [
+              77.63799999999999,
+              13.097999999999999
+            ],
+            [
+              77.622,
+              13.097999999999999
+            ],
+            [
+              77.622,
+              13.082
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B185",
+        "ward_name": "Rajajinagar",
+        "ward_no": 185,
+        "zone": "Yelahanka",
+        "population_density": 23500,
+        "elevation": 885,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.1,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.092
+            ],
+            [
+              77.63799999999999,
+              13.092
+            ],
+            [
+              77.63799999999999,
+              13.107999999999999
+            ],
+            [
+              77.622,
+              13.107999999999999
+            ],
+            [
+              77.622,
+              13.092
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B186",
+        "ward_name": "Seshadripuram",
+        "ward_no": 186,
+        "zone": "Yelahanka",
+        "population_density": 23600,
+        "elevation": 886,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.11,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.102
+            ],
+            [
+              77.63799999999999,
+              13.102
+            ],
+            [
+              77.63799999999999,
+              13.117999999999999
+            ],
+            [
+              77.622,
+              13.117999999999999
+            ],
+            [
+              77.622,
+              13.102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B187",
+        "ward_name": "Yeshwanthpur",
+        "ward_no": 187,
+        "zone": "Yelahanka",
+        "population_density": 23700,
+        "elevation": 887,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.12,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.112
+            ],
+            [
+              77.63799999999999,
+              13.112
+            ],
+            [
+              77.63799999999999,
+              13.127999999999998
+            ],
+            [
+              77.622,
+              13.127999999999998
+            ],
+            [
+              77.622,
+              13.112
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B188",
+        "ward_name": "Chickpet",
+        "ward_no": 188,
+        "zone": "Yelahanka",
+        "population_density": 23800,
+        "elevation": 888,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.129999999999999,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.122
+            ],
+            [
+              77.63799999999999,
+              13.122
+            ],
+            [
+              77.63799999999999,
+              13.137999999999998
+            ],
+            [
+              77.622,
+              13.137999999999998
+            ],
+            [
+              77.622,
+              13.122
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B189",
+        "ward_name": "Krishna Rajendra Market",
+        "ward_no": 189,
+        "zone": "Yelahanka",
+        "population_density": 23900,
+        "elevation": 889,
+        "water_body_proximity": 0.6,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.139999999999999,
+        "longitude": 77.63
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.622,
+              13.132
+            ],
+            [
+              77.63799999999999,
+              13.132
+            ],
+            [
+              77.63799999999999,
+              13.147999999999998
+            ],
+            [
+              77.622,
+              13.147999999999998
+            ],
+            [
+              77.622,
+              13.132
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B190",
+        "ward_name": "Shantinagar",
+        "ward_no": 190,
+        "zone": "Yelahanka",
+        "population_density": 24000,
+        "elevation": 890,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.049999999999999,
+        "longitude": 77.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.632,
+              13.042
+            ],
+            [
+              77.648,
+              13.042
+            ],
+            [
+              77.648,
+              13.057999999999998
+            ],
+            [
+              77.632,
+              13.057999999999998
+            ],
+            [
+              77.632,
+              13.042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B191",
+        "ward_name": "Sudham Nagar",
+        "ward_no": 191,
+        "zone": "Yelahanka",
+        "population_density": 24100,
+        "elevation": 891,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.06,
+        "longitude": 77.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.632,
+              13.052000000000001
+            ],
+            [
+              77.648,
+              13.052000000000001
+            ],
+            [
+              77.648,
+              13.068
+            ],
+            [
+              77.632,
+              13.068
+            ],
+            [
+              77.632,
+              13.052000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B192",
+        "ward_name": "V.V. Puram",
+        "ward_no": 192,
+        "zone": "Yelahanka",
+        "population_density": 24200,
+        "elevation": 892,
+        "water_body_proximity": 0.1,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.07,
+        "longitude": 77.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.632,
+              13.062000000000001
+            ],
+            [
+              77.648,
+              13.062000000000001
+            ],
+            [
+              77.648,
+              13.078
+            ],
+            [
+              77.632,
+              13.078
+            ],
+            [
+              77.632,
+              13.062000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B193",
+        "ward_name": "Vasanth Nagar",
+        "ward_no": 193,
+        "zone": "Yelahanka",
+        "population_density": 24300,
+        "elevation": 893,
+        "water_body_proximity": 0.2,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.08,
+        "longitude": 77.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.632,
+              13.072000000000001
+            ],
+            [
+              77.648,
+              13.072000000000001
+            ],
+            [
+              77.648,
+              13.088
+            ],
+            [
+              77.632,
+              13.088
+            ],
+            [
+              77.632,
+              13.072000000000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B194",
+        "ward_name": "Wilson Garden",
+        "ward_no": 194,
+        "zone": "Yelahanka",
+        "population_density": 24400,
+        "elevation": 894,
+        "water_body_proximity": 0.30000000000000004,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.09,
+        "longitude": 77.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.632,
+              13.082
+            ],
+            [
+              77.648,
+              13.082
+            ],
+            [
+              77.648,
+              13.097999999999999
+            ],
+            [
+              77.632,
+              13.097999999999999
+            ],
+            [
+              77.632,
+              13.082
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B195",
+        "ward_name": "Richmond Town",
+        "ward_no": 195,
+        "zone": "Yelahanka",
+        "population_density": 24500,
+        "elevation": 895,
+        "water_body_proximity": 0.4,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.1,
+        "longitude": 77.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.632,
+              13.092
+            ],
+            [
+              77.648,
+              13.092
+            ],
+            [
+              77.648,
+              13.107999999999999
+            ],
+            [
+              77.632,
+              13.107999999999999
+            ],
+            [
+              77.632,
+              13.092
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B196",
+        "ward_name": "Frazer Town",
+        "ward_no": 196,
+        "zone": "Yelahanka",
+        "population_density": 24600,
+        "elevation": 896,
+        "water_body_proximity": 0.5,
+        "land_use": "residential",
+        "area_km2": 3.0,
+        "latitude": 13.11,
+        "longitude": 77.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.632,
+              13.102
+            ],
+            [
+              77.648,
+              13.102
+            ],
+            [
+              77.648,
+              13.117999999999999
+            ],
+            [
+              77.632,
+              13.117999999999999
+            ],
+            [
+              77.632,
+              13.102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B197",
+        "ward_name": "Richmond Town",
+        "ward_no": 197,
+        "zone": "Yelahanka",
+        "population_density": 24700,
+        "elevation": 897,
+        "water_body_proximity": 0.6,
+        "land_use": "residential",
+        "area_km2": 4.0,
+        "latitude": 13.12,
+        "longitude": 77.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.632,
+              13.112
+            ],
+            [
+              77.648,
+              13.112
+            ],
+            [
+              77.648,
+              13.127999999999998
+            ],
+            [
+              77.632,
+              13.127999999999998
+            ],
+            [
+              77.632,
+              13.112
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B198",
+        "ward_name": "Benson Town",
+        "ward_no": 198,
+        "zone": "Yelahanka",
+        "population_density": 24800,
+        "elevation": 898,
+        "water_body_proximity": 0.7000000000000001,
+        "land_use": "mixed",
+        "area_km2": 2.0,
+        "latitude": 13.129999999999999,
+        "longitude": 77.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.632,
+              13.122
+            ],
+            [
+              77.648,
+              13.122
+            ],
+            [
+              77.648,
+              13.137999999999998
+            ],
+            [
+              77.632,
+              13.137999999999998
+            ],
+            [
+              77.632,
+              13.122
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

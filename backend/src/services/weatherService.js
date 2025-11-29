@@ -104,76 +104,21 @@ class WeatherService {
   }
 
   /**
-   * Generate mock weather data for development
-   * @returns {Object} Mock weather data
-   */
-  getMockWeatherData() {
-    const today = new Date().toISOString().split('T')[0];
-    return {
-      date: today,
-      temperature: 28 + Math.random() * 5, // 28-33°C
-      humidity: 60 + Math.random() * 20, // 60-80%
-      rainfall: Math.random() * 10, // 0-10mm
-      pressure: 1010 + Math.random() * 10,
-      wind_speed: 2 + Math.random() * 3,
-      description: 'Partly cloudy',
-      location: 'Bengaluru',
-      coordinates: { lat: 12.9716, lon: 77.5946 }
-    };
-  }
-
-  /**
-   * Generate mock forecast data for development
-   * @returns {Array} Mock forecast data
-   */
-  getMockForecastData() {
-    const forecast = [];
-    for (let i = 0; i < 40; i += 8) { // 5 days, every 3 hours
-      const date = new Date();
-      date.setDate(date.getDate() + Math.floor(i / 8));
-
-      forecast.push({
-        date: date.toISOString().split('T')[0],
-        time: `${String(Math.floor(i % 24 / 3) * 3).padStart(2, '0')}:00`,
-        temperature: 26 + Math.random() * 8,
-        humidity: 55 + Math.random() * 25,
-        rainfall: Math.random() * 15,
-        pressure: 1008 + Math.random() * 12,
-        wind_speed: 1 + Math.random() * 4,
-        description: ['Clear sky', 'Few clouds', 'Scattered clouds', 'Broken clouds'][Math.floor(Math.random() * 4)]
-      });
-    }
-    return forecast;
-  }
-
-  /**
-   * Generate mock historical weather data
+   * Get historical weather data from external API
    * @param {Date} startDate
    * @param {Date} endDate
-   * @returns {Array} Historical weather data
+   * @returns {Promise<Array>} Historical weather data
    */
-  generateHistoricalData(startDate, endDate) {
-    const data = [];
-    const currentDate = new Date(startDate);
-
-    while (currentDate <= endDate) {
-      // Simulate seasonal patterns (higher rainfall in monsoon months)
-      const month = currentDate.getMonth() + 1;
-      const isMonsoon = month >= 6 && month <= 9;
-
-      data.push({
-        date: currentDate.toISOString().split('T')[0],
-        temperature: 25 + Math.random() * 8 + (isMonsoon ? -2 : 2),
-        humidity: 50 + Math.random() * 30 + (isMonsoon ? 10 : 0),
-        rainfall: isMonsoon ? Math.random() * 20 : Math.random() * 5,
-        pressure: 1005 + Math.random() * 15,
-        wind_speed: 1 + Math.random() * 3
-      });
-
-      currentDate.setDate(currentDate.getDate() + 1);
+  async getHistoricalWeather(startDate, endDate) {
+    try {
+      // Use a weather API that supports historical data
+      // For now, this would need to be implemented with a service like Visual Crossing Weather API
+      // or a similar service that provides historical weather data
+      throw new Error('Historical weather API not implemented yet');
+    } catch (error) {
+      console.error('Error fetching historical weather:', error.message);
+      throw error;
     }
-
-    return data;
   }
 
   /**

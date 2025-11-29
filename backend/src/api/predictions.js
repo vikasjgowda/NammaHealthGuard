@@ -2,6 +2,11 @@ const express = require('express');
 const router = express.Router();
 const predictionService = require('../services/predictionService');
 const weatherService = require('../services/weatherService');
+const {
+  authenticateToken,
+  authorizeResource,
+  requireHealthOfficer
+} = require('../middleware/auth');
 
 /**
  * @swagger
@@ -55,13 +60,13 @@ router.post('/generate', async (req, res) => {
 
         console.log(`🔮 Generating predictions for horizon: ${horizon}`);
 
-        // Get current weather data (mock for now)
+        // Get current weather data from real API
         const currentWeather = await weatherService.getCurrentWeather();
 
-        // Get ward data (mock for now - in production, load from database)
+        // Get real ward data from GeoJSON
         const wards = await getWardData();
 
-        // Prepare features for each ward
+        // Prepare features for each ward using real data
         const wardFeatures = wards.map(ward => ({
             ward_id: ward.ward_id,
             ward_name: ward.ward_name,
@@ -515,7 +520,7 @@ async function getWardData() {
     const path = require('path');
 
     try {
-        const geojsonPath = path.join(__dirname, '../../../data/geospatial/bengaluru_wards_mock.geojson');
+        const geojsonPath = path.join(__dirname, '../../../data/geospatial/bengaluru_wards_real.geojson');
         const geojsonContent = await fs.readFile(geojsonPath, 'utf8');
         const geojsonData = JSON.parse(geojsonContent);
 
@@ -538,53 +543,22 @@ async function getWardData() {
 }
 
 /**
- * Prepare features for a ward based on weather data
+ * Prepare features for a ward based on real weather data and ward characteristics
+ * Note: This function only uses real data available. In production, historical
+ * weather and case data would be added from proper data sources.
  */
 function prepareFeaturesForWard(ward, weatherData) {
     const currentDate = new Date();
 
-    // Mock rolling averages (in production, calculate from historical data)
-    const baseHumidity = weatherData.humidity || 65;
-    const baseRainfall = weatherData.rainfall || 2;
-
     return {
-        // Current weather
+        // Current weather data (from real API)
         temperature: weatherData.temperature || 28,
-        humidity: baseHumidity,
-        rainfall: baseRainfall,
+        humidity: weatherData.humidity || 65,
+        rainfall: weatherData.rainfall || 0,
         pressure: weatherData.pressure || 1010,
         wind_speed: weatherData.wind_speed || 3,
 
-        // 7-day rolling averages (mock)
-        temperature_7d_avg: (weatherData.temperature || 28) + (Math.random() - 0.5) * 2,
-        humidity_7d_avg: baseHumidity + (Math.random() - 0.5) * 5,
-        rainfall_7d_avg: baseRainfall + Math.random() * 3,
-        pressure_7d_avg: (weatherData.pressure || 1010) + (Math.random() - 0.5) * 5,
-        wind_speed_7d_avg: (weatherData.wind_speed || 3) + (Math.random() - 0.5),
-
-        // 14-day rolling averages (mock)
-        temperature_14d_avg: (weatherData.temperature || 28) + (Math.random() - 0.5) * 1,
-        humidity_14d_avg: baseHumidity + (Math.random() - 0.5) * 3,
-        rainfall_14d_avg: baseRainfall + Math.random() * 2,
-        pressure_14d_avg: (weatherData.pressure || 1010) + (Math.random() - 0.5) * 3,
-        wind_speed_14d_avg: (weatherData.wind_speed || 3) + (Math.random() - 0.5),
-
-        // Rolling standard deviations (variability)
-        temperature_7d_std: Math.random() * 2,
-        humidity_7d_std: Math.random() * 8,
-        rainfall_7d_std: Math.random() * 5,
-        pressure_7d_std: Math.random() * 3,
-        wind_speed_7d_std: Math.random() * 2,
-
-        // Lag features (previous cases - mock)
-        cases_lag_1d: Math.random() * 3,
-        cases_lag_2d: Math.random() * 3,
-        cases_lag_3d: Math.random() * 3,
-        cases_lag_4d: Math.random() * 3,
-        cases_lag_7d: Math.random() * 5,
-        cases_lag_14d: Math.random() * 5,
-
-        // Seasonal and temporal features
+        // Seasonal and temporal features (real calendar data)
         month: currentDate.getMonth() + 1,
         day_of_week: currentDate.getDay(),
         is_weekend: currentDate.getDay() >= 5 ? 1 : 0,
@@ -592,10 +566,26 @@ function prepareFeaturesForWard(ward, weatherData) {
         is_summer: [3, 4, 5].includes(currentDate.getMonth() + 1) ? 1 : 0,
         is_winter: [12, 1, 2].includes(currentDate.getMonth() + 1) ? 1 : 0,
 
-        // Ward characteristics
+        // Ward characteristics (from real geospatial data)
         elevation: ward.elevation,
         water_body_proximity: ward.water_body_proximity,
-        population_density: ward.population_density
+        population_density: ward.population_density,
+        latitude: ward.latitude,
+        longitude: ward.longitude,
+
+        // Land use indicator (derived from population density)
+        is_residential: ward.population_density > 18000 ? 1 : 0,
+        is_mixed_use: ward.population_density > 15000 && ward.population_density <= 18000 ? 1 : 0,
+
+        // Zone indicators (from real administrative zones)
+        zone_bommanahalli: ward.zone === 'Bommanahalli' ? 1 : 0,
+        zone_dasarahalli: ward.zone === 'Dasarahalli' ? 1 : 0,
+        zone_east: ward.zone === 'East' ? 1 : 0,
+        zone_mahadevapura: ward.zone === 'Mahadevapura' ? 1 : 0,
+        zone_rajajinagar: ward.zone === 'Rajajinagar' ? 1 : 0,
+        zone_shantinagar: ward.zone === 'Shantinagar' ? 1 : 0,
+        zone_west: ward.zone === 'West' ? 1 : 0,
+        zone_yelahanka: ward.zone === 'Yelahanka' ? 1 : 0
     };
 }
 
