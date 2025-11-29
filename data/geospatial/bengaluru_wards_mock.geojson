@@ -1,0 +1,115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B001",
+        "ward_name": "Rajajinagar",
+        "population_density": 15000,
+        "elevation": 920,
+        "water_body_proximity": 0.8,
+        "land_use": "residential",
+        "area_km2": 2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.5500, 12.9800],
+          [77.5700, 12.9800],
+          [77.5700, 13.0000],
+          [77.5500, 13.0000],
+          [77.5500, 12.9800]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B002",
+        "ward_name": "Malleshwaram",
+        "population_density": 18000,
+        "elevation": 950,
+        "water_body_proximity": 0.6,
+        "land_use": "mixed",
+        "area_km2": 3.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.5600, 12.9900],
+          [77.5800, 12.9900],
+          [77.5800, 13.0100],
+          [77.5600, 13.0100],
+          [77.5600, 12.9900]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B003",
+        "ward_name": "Basavanagudi",
+        "population_density": 22000,
+        "elevation": 880,
+        "water_body_proximity": 0.4,
+        "land_use": "residential",
+        "area_km2": 2.8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.5700, 12.9300],
+          [77.5900, 12.9300],
+          [77.5900, 12.9500],
+          [77.5700, 12.9500],
+          [77.5700, 12.9300]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B004",
+        "ward_name": "Jayanagar",
+        "population_density": 25000,
+        "elevation": 860,
+        "water_body_proximity": 0.3,
+        "land_use": "residential",
+        "area_km2": 4.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.5800, 12.9200],
+          [77.6000, 12.9200],
+          [77.6000, 12.9400],
+          [77.5800, 12.9400],
+          [77.5800, 12.9200]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_id": "B005",
+        "ward_name": "Koramangala",
+        "population_density": 20000,
+        "elevation": 890,
+        "water_body_proximity": 0.2,
+        "land_use": "mixed",
+        "area_km2": 5.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.6100, 12.9200],
+          [77.6300, 12.9200],
+          [77.6300, 12.9400],
+          [77.6100, 12.9400],
+          [77.6100, 12.9200]
+        ]]
+      }
+    }
+  ]
+}
