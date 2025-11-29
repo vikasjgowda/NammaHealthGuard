@@ -1,0 +1,256 @@
+{
+  "prediction_horizon": "1week",
+  "model_info": {
+    "type": "RandomForestRegressor",
+    "best_params": {
+      "max_depth": 15,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 50
+    }
+  },
+  "performance_metrics": {
+    "mae": 0.0011753902662993575,
+    "rmse": 0.017773185816503247,
+    "r2": 0.0
+  },
+  "feature_analysis": {
+    "top_builtin_features": [
+      {
+        "feature": "cases_lag_4d",
+        "importance": 0.20690895063949774
+      },
+      {
+        "feature": "cases_lag_1d",
+        "importance": 0.1692130263662001
+      },
+      {
+        "feature": "cases_lag_7d",
+        "importance": 0.1617362611876047
+      },
+      {
+        "feature": "cases_lag_2d",
+        "importance": 0.1555601395891815
+      },
+      {
+        "feature": "cases_lag_3d",
+        "importance": 0.12484219632264486
+      },
+      {
+        "feature": "cases_lag_14d",
+        "importance": 0.03950301638368407
+      },
+      {
+        "feature": "month",
+        "importance": 0.016219149531218398
+      },
+      {
+        "feature": "temperature_7d_std",
+        "importance": 0.012918322614146058
+      },
+      {
+        "feature": "rainfall_14d_avg",
+        "importance": 0.009552809428490924
+      },
+      {
+        "feature": "wind_speed_14d_avg",
+        "importance": 0.008535458418429641
+      }
+    ],
+    "top_permutation_features": [
+      {
+        "feature": "humidity_14d_avg",
+        "importance_mean": 0.002530762167125803,
+        "importance_std": 0.0003764518780626319
+      },
+      {
+        "feature": "month",
+        "importance_mean": 0.0019540863177226813,
+        "importance_std": 0.0002495542736670419
+      },
+      {
+        "feature": "rainfall_14d_avg",
+        "importance_mean": 0.0018181818181818173,
+        "importance_std": 0.0005360705057603826
+      },
+      {
+        "feature": "humidity_7d_avg",
+        "importance_mean": 0.0016822773186409546,
+        "importance_std": 0.00029853922168912535
+      },
+      {
+        "feature": "rainfall",
+        "importance_mean": 0.0010688705234159779,
+        "importance_std": 0.0007911576296960756
+      },
+      {
+        "feature": "humidity",
+        "importance_mean": 0.00041138659320477493,
+        "importance_std": 5.990635970725471e-05
+      },
+      {
+        "feature": "is_monsoon",
+        "importance_mean": 0.00022038567493112932,
+        "importance_std": 4.4986037516679e-05
+      },
+      {
+        "feature": "rainfall_7d_avg",
+        "importance_mean": 2.9384756657483897e-05,
+        "importance_std": 3.5988830013343255e-05
+      },
+      {
+        "feature": "is_summer",
+        "importance_mean": 2.571166207529837e-05,
+        "importance_std": 7.929121449007491e-05
+      },
+      {
+        "feature": "temperature_7d_std",
+        "importance_mean": 1.1019283746556332e-05,
+        "importance_std": 1.872918094983573e-05
+      }
+    ],
+    "top_shap_features": [
+      {
+        "feature": "rainfall_14d_avg",
+        "shap_importance": 0.0032719999999999984
+      },
+      {
+        "feature": "humidity_7d_avg",
+        "shap_importance": 0.0028000000000000004
+      },
+      {
+        "feature": "month",
+        "shap_importance": 0.0026970000000000006
+      },
+      {
+        "feature": "rainfall",
+        "shap_importance": 0.0023440000000000023
+      },
+      {
+        "feature": "humidity_7d_std",
+        "shap_importance": 0.0010840000000000003
+      },
+      {
+        "feature": "humidity_14d_avg",
+        "shap_importance": 0.0007490000000000003
+      },
+      {
+        "feature": "wind_speed",
+        "shap_importance": 0.0005920000000000002
+      },
+      {
+        "feature": "wind_speed_7d_std",
+        "shap_importance": 0.0005840000000000002
+      },
+      {
+        "feature": "is_summer",
+        "shap_importance": 0.0005839999999999999
+      },
+      {
+        "feature": "rainfall_7d_avg",
+        "shap_importance": 0.00033700000000000033
+      }
+    ]
+  },
+  "temporal_analysis": [
+    {
+      "month": 1,
+      "mae": 0.07669295101553165,
+      "mean_actual": 0.08172043010752689,
+      "mean_pred": 0.1128936678614098,
+      "sample_count": 465
+    },
+    {
+      "month": 2,
+      "mae": 0.062209150326797386,
+      "mean_actual": 0.08,
+      "mean_pred": 0.12220392156862746,
+      "sample_count": 425
+    },
+    {
+      "month": 3,
+      "mae": 0.07019115890083631,
+      "mean_actual": 0.15913978494623657,
+      "mean_pred": 0.21076463560334527,
+      "sample_count": 465
+    },
+    {
+      "month": 4,
+      "mae": 0.1421037037037037,
+      "mean_actual": 0.38666666666666666,
+      "mean_pred": 0.4935407407407407,
+      "sample_count": 450
+    },
+    {
+      "month": 5,
+      "mae": 0.4048602150537634,
+      "mean_actual": 1.1935483870967742,
+      "mean_pred": 1.5481720430107526,
+      "sample_count": 465
+    },
+    {
+      "month": 6,
+      "mae": 0.36528888888888894,
+      "mean_actual": 2.8933333333333335,
+      "mean_pred": 3.052844444444444,
+      "sample_count": 450
+    },
+    {
+      "month": 7,
+      "mae": 0.9215913978494624,
+      "mean_actual": 4.913978494623656,
+      "mean_pred": 4.016795698924731,
+      "sample_count": 465
+    },
+    {
+      "month": 8,
+      "mae": 2.150451612903226,
+      "mean_actual": 6.913978494623656,
+      "mean_pred": 4.76352688172043,
+      "sample_count": 465
+    },
+    {
+      "month": 9,
+      "mae": 2.2837533333333333,
+      "mean_actual": 6.226666666666667,
+      "mean_pred": 3.9429133333333333,
+      "sample_count": 450
+    },
+    {
+      "month": 10,
+      "mae": 0.08559139784946238,
+      "mean_actual": 0.0,
+      "mean_pred": 0.08559139784946238,
+      "sample_count": 465
+    },
+    {
+      "month": 11,
+      "mae": 0.0005333333333333334,
+      "mean_actual": 0.0,
+      "mean_pred": 0.0005333333333333334,
+      "sample_count": 450
+    },
+    {
+      "month": 12,
+      "mae": 0.0006511627906976745,
+      "mean_actual": 0.0,
+      "mean_pred": 0.0006511627906976745,
+      "sample_count": 430
+    }
+  ],
+  "insights": [
+    "Excellent prediction accuracy with MAE < 1 case",
+    "Most important feature: humidity_14d_avg",
+    "Average monsoon MAE: 1.43",
+    "Weather features are significant predictors of malaria cases"
+  ],
+  "recommendations": [
+    "Consider collecting more data or engineering additional features",
+    "Try ensemble methods or different algorithms",
+    "Focus on improving predictions for months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",
+    "Monitor weather patterns closely during monsoon season",
+    "Consider adding healthcare facility density as a feature",
+    "Evaluate model performance monthly and retrain as needed"
+  ]
+}
