@@ -128,12 +128,29 @@ async function getWardData() {
         const geojsonContent = await fs.readFile(geojsonPath, 'utf8');
         const geojsonData = JSON.parse(geojsonContent);
 
-        return geojsonData.features.map(feature => ({
-            ward_id: feature.properties.ward_id,
-            ward_name: feature.properties.ward_name,
-            properties: feature.properties,
-            geometry: feature.geometry
-        }));
+        return geojsonData.features.map(feature => {
+            const props = feature.properties;
+            // Handle different property formats
+            const wardNo = props.ward_id || props.KGISWardNo || props.WARD_NO || props.ward_no;
+            const wardName = props.ward_name || props.KGISWardName || props.WARD_NAME;
+
+            // Format ward_id as B001, B002, etc.
+            let formattedId = wardNo ? wardNo.toString() : '';
+            if (formattedId && !formattedId.startsWith('B')) {
+                formattedId = 'B' + formattedId.padStart(3, '0');
+            }
+
+            return {
+                ward_id: formattedId,
+                ward_name: wardName,
+                properties: {
+                    ...props,
+                    ward_id: formattedId,
+                    ward_name: wardName
+                },
+                geometry: feature.geometry
+            };
+        });
     } catch (error) {
         console.error('Error loading ward data:', error);
         throw error;

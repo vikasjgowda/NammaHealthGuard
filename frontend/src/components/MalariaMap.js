@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useRef } from 'react';
 import { MapContainer, TileLayer, GeoJSON, useMap } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
@@ -50,6 +50,12 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
   const [geoJsonData, setGeoJsonData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const predictionsRef = useRef(predictions);
+
+  // Update ref whenever predictions change
+  useEffect(() => {
+    predictionsRef.current = predictions;
+  }, [predictions]);
 
   useEffect(() => {
     const fetchWardData = async () => {
@@ -65,8 +71,8 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
           type: 'FeatureCollection',
           features: wardData.map(ward => ({
             type: 'Feature',
-            properties: ward,
-            geometry: {
+            properties: ward.properties || ward,
+            geometry: ward.geometry || {
               type: 'Polygon',
               coordinates: [generateWardPolygon(ward)]
             }
@@ -112,11 +118,22 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
 
   const onEachFeature = (feature, layer) => {
     const wardId = feature.properties.ward_id;
-    const prediction = predictions.find(p => p.ward_id === wardId);
+    // Use ref to get latest predictions
+    const prediction = predictionsRef.current.find(p => p.ward_id === wardId);
+
+    // Debugging log
+    if (!prediction) {
+      console.log(`[MalariaMap] No prediction found for ward ${wardId}. Available predictions:`, predictionsRef.current.length);
+      if (predictionsRef.current.length > 0) {
+        console.log('[MalariaMap] Sample prediction ID:', predictionsRef.current[0].ward_id);
+      }
+    } else {
+      // console.log(`[MalariaMap] Found prediction for ${wardId}:`, prediction);
+    }
 
     const tooltipContent = `
       <div class="p-2">
-        <h3 class="font-bold text-slate-800">${feature.properties.ward_name}</h3>
+        <h3 class="font-bold text-slate-800">${feature.properties.ward_name || 'Unknown Ward'}</h3>
         <p class="text-xs text-slate-500 mb-1">ID: ${wardId}</p>
         <div class="grid grid-cols-2 gap-x-4 gap-y-1 text-xs mt-2">
           <span class="text-slate-500">Predicted Cases:</span>
@@ -150,11 +167,9 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
       },
       mouseout: (e) => {
         const layer = e.target;
-        // Reset style
-        // We need to re-apply the original style function logic
-        // But Leaflet's resetStyle requires the GeoJSON layer reference which is tricky here
-        // So we manually reset to approximate defaults
-        const prediction = predictions.find(p => p.ward_id === wardId);
+        // Use ref to get latest predictions for reset
+        const currentPredictions = predictionsRef.current;
+        const prediction = currentPredictions.find(p => p.ward_id === wardId);
         const riskLevel = prediction ? prediction.risk_level : 'unknown';
 
         layer.setStyle({
@@ -166,6 +181,8 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
         });
       },
       click: () => {
+        const currentPredictions = predictionsRef.current;
+        const prediction = currentPredictions.find(p => p.ward_id === wardId);
         if (prediction) {
           onWardSelect({
             ...feature.properties,
@@ -230,6 +247,7 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
         />
         {geoJsonData && (
           <GeoJSON
+            key={predictions.length}
             data={geoJsonData}
             style={style}
             onEachFeature={onEachFeature}

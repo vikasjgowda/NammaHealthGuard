@@ -5,7 +5,7 @@ const PredictionsTable = ({ predictions, selectedWard, onWardSelect }) => {
   const [sortConfig, setSortConfig] = useState({ key: 'prediction', direction: 'desc' });
   const [filterText, setFilterText] = useState('');
 
-  const sortedPredictions = [...predictions].sort((a, b) => {
+  const sortedPredictions = [...(predictions || [])].sort((a, b) => {
     if (a[sortConfig.key] < b[sortConfig.key]) {
       return sortConfig.direction === 'asc' ? -1 : 1;
     }
@@ -16,7 +16,7 @@ const PredictionsTable = ({ predictions, selectedWard, onWardSelect }) => {
   });
 
   const filteredPredictions = sortedPredictions.filter(p =>
-    p.ward_name.toLowerCase().includes(filterText.toLowerCase())
+    (p.ward_name || '').toLowerCase().includes(filterText.toLowerCase())
   );
 
   const requestSort = (key) => {
@@ -47,6 +47,8 @@ const PredictionsTable = ({ predictions, selectedWard, onWardSelect }) => {
           </div>
           <input
             type="text"
+            name="search"
+            autoComplete="off"
             placeholder="Search wards..."
             className="pl-9 pr-4 py-2 w-full text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-all"
             value={filterText}

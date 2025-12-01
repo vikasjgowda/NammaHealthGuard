@@ -3,9 +3,9 @@ const router = express.Router();
 const predictionService = require('../services/predictionService');
 const weatherService = require('../services/weatherService');
 const {
-  authenticateToken,
-  authorizeResource,
-  requireHealthOfficer
+    authenticateToken,
+    authorizeResource,
+    requireHealthOfficer
 } = require('../middleware/auth');
 
 /**
@@ -508,6 +508,67 @@ router.get('/features/importance', async (req, res) => {
     }
 });
 
+/**
+ * @swagger
+ * /api/predictions/forecast/{wardId}:
+ *   get:
+ *     summary: Get forecast for a specific ward
+ *     description: Retrieve historical and future case forecast for a ward
+ *     tags: [Predictions]
+ *     parameters:
+ *       - in: path
+ *         name: wardId
+ *         required: true
+ *         schema:
+ *           type: string
+ *         description: Ward identifier
+ *     responses:
+ *       200:
+ *         description: Forecast retrieved successfully
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: object
+ *               properties:
+ *                 success:
+ *                   type: boolean
+ *                 data:
+ *                   type: array
+ *                   items:
+ *                     type: object
+ *                     properties:
+ *                       date:
+ *                         type: string
+ *                       cases:
+ *                         type: integer
+ *                       isForecast:
+ *                         type: boolean
+ *                 timestamp:
+ *                   type: string
+ *                   format: date-time
+ */
+router.get('/forecast/:wardId', async (req, res) => {
+    try {
+        const { wardId } = req.params;
+        const forecast = predictionService.getForecast(wardId);
+
+        res.json({
+            success: true,
+            data: forecast,
+            timestamp: new Date().toISOString()
+        });
+
+    } catch (error) {
+        console.error(`❌ Error retrieving forecast for ward ${req.params.wardId}:`, error);
+        res.status(500).json({
+            success: false,
+            error: 'Failed to retrieve forecast',
+            message: error.message,
+            timestamp: new Date().toISOString()
+        });
+    }
+});
+
 // Helper functions
 
 /**
@@ -524,11 +585,40 @@ async function getWardData() {
         const geojsonContent = await fs.readFile(geojsonPath, 'utf8');
         const geojsonData = JSON.parse(geojsonContent);
 
-        return geojsonData.features.map(feature => ({
-            ward_id: feature.properties.ward_id,
-            ward_name: feature.properties.ward_name,
-            ...feature.properties
-        }));
+        return geojsonData.features.map(feature => {
+            const props = feature.properties;
+            // Handle different property formats
+            const wardNo = props.ward_id || props.KGISWardNo || props.WARD_NO || props.ward_no;
+            const wardName = props.ward_name || props.KGISWardName || props.WARD_NAME;
+
+            // Format ward_id as B001, B002, etc.
+            let formattedId = wardNo ? wardNo.toString() : '';
+            if (formattedId && !formattedId.startsWith('B')) {
+                formattedId = 'B' + formattedId.padStart(3, '0');
+            }
+
+            // Generate deterministic synthetic data for missing features
+            const hash = formattedId.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
+            const pseudoRandom = (seed) => {
+                const x = Math.sin(seed++) * 10000;
+                return x - Math.floor(x);
+            };
+
+            return {
+                ward_id: formattedId,
+                ward_name: wardName,
+                ...props,
+                ward_id: formattedId,
+                ward_name: wardName,
+                // Synthetic features for model testing
+                population_density: 10000 + Math.floor(pseudoRandom(hash) * 20000), // 10k - 30k
+                elevation: 850 + Math.floor(pseudoRandom(hash + 1) * 150), // 850m - 1000m
+                water_body_proximity: pseudoRandom(hash + 2), // 0.0 - 1.0
+                latitude: 12.97 + pseudoRandom(hash + 3) * 0.1, // Approx lat
+                longitude: 77.59 + pseudoRandom(hash + 4) * 0.1, // Approx lon
+                zone: ['East', 'West', 'South', 'North', 'Central', 'Bommanahalli', 'Mahadevapura', 'Rajarajeshwari Nagar'][Math.floor(pseudoRandom(hash + 5) * 8)]
+            };
+        });
     } catch (error) {
         console.error('Error loading ward data:', error);
         // Return minimal mock data

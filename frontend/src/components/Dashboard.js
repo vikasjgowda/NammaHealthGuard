@@ -3,6 +3,7 @@ import MalariaMap from './MalariaMap';
 import StatsCards from './StatsCards';
 import WeatherWidget from './WeatherWidget';
 import PredictionsTable from './PredictionsTable';
+import ForecastChart from './ForecastChart';
 import { ArrowPathIcon, MapPinIcon, CloudIcon, ChartBarIcon, ShieldCheckIcon } from '@heroicons/react/24/outline';
 
 const Dashboard = ({ data, onRefresh, user, onLogout }) => {
@@ -195,9 +196,9 @@ const Dashboard = ({ data, onRefresh, user, onLogout }) => {
                       <p className="text-brand-600 text-sm font-medium">Ward ID: {selectedWard.ward_id}</p>
                     </div>
                     <span className={`px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide ${selectedWard.risk_level === 'low' ? 'bg-green-100 text-green-700' :
-                        selectedWard.risk_level === 'moderate' ? 'bg-amber-100 text-amber-700' :
-                          selectedWard.risk_level === 'high' ? 'bg-red-100 text-red-700' :
-                            'bg-red-900 text-white'
+                      selectedWard.risk_level === 'moderate' ? 'bg-amber-100 text-amber-700' :
+                        selectedWard.risk_level === 'high' ? 'bg-red-100 text-red-700' :
+                          'bg-red-900 text-white'
                       }`}>
                       {selectedWard.risk_level} Risk
                     </span>
@@ -225,8 +226,8 @@ const Dashboard = ({ data, onRefresh, user, onLogout }) => {
                     <div className="w-full bg-slate-200 rounded-full h-2 mb-2">
                       <div
                         className={`h-2 rounded-full ${selectedWard.risk_level === 'low' ? 'bg-green-500' :
-                            selectedWard.risk_level === 'moderate' ? 'bg-amber-500' :
-                              'bg-red-500'
+                          selectedWard.risk_level === 'moderate' ? 'bg-amber-500' :
+                            'bg-red-500'
                           }`}
                         style={{ width: `${Math.min((selectedWard.prediction / 20) * 100, 100)}%` }}
                       ></div>
@@ -244,6 +245,10 @@ const Dashboard = ({ data, onRefresh, user, onLogout }) => {
                       <span className="text-sm font-bold text-blue-800">{selectedWard.confidence}</span>
                     </div>
                   )}
+
+                  <div className="pt-2">
+                    <ForecastChart selectedWard={selectedWard} />
+                  </div>
                 </div>
               </div>
             ) : (
