@@ -1,3 +1,4 @@
+
 // API service for NammaHealthGuard frontend
 const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:3001';
 
@@ -34,6 +35,14 @@ class ApiService {
 
     try {
       const response = await fetch(url, config);
+
+      if (response.status === 401) {
+        // Token expired or invalid
+        localStorage.removeItem('authToken');
+        localStorage.removeItem('user');
+        window.location.reload(); // Force reload to reset app state to login
+        throw new Error('Session expired. Please login again.');
+      }
 
       if (!response.ok) {
         const errorData = await response.json().catch(() => ({}));

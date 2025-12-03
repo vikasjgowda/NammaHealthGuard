@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { EyeIcon, EyeSlashIcon, UserPlusIcon, ShieldCheckIcon } from '@heroicons/react/24/outline';
 import apiService from '../services/api';
 
+import ThemeToggle from './ThemeToggle';
+
 const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
   const [formData, setFormData] = useState({
     username: '',
@@ -81,23 +83,26 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
 
   if (success) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 py-12 px-4 sm:px-6 lg:px-8">
+      <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 dark:from-slate-950 dark:via-slate-950 dark:to-slate-900 py-12 px-4 sm:px-6 lg:px-8 transition-colors duration-300 relative">
+        <div className="absolute top-4 right-4">
+          <ThemeToggle />
+        </div>
         <div className="max-w-md w-full space-y-8">
           <div className="text-center">
-            <div className="mx-auto h-16 w-16 bg-green-100 rounded-2xl flex items-center justify-center">
-              <ShieldCheckIcon className="h-8 w-8 text-green-600" />
+            <div className="mx-auto h-16 w-16 bg-green-100 dark:bg-green-900/30 rounded-2xl flex items-center justify-center">
+              <ShieldCheckIcon className="h-8 w-8 text-green-600 dark:text-green-400" />
             </div>
-            <h2 className="mt-6 text-3xl font-bold text-green-800 font-display">
+            <h2 className="mt-6 text-3xl font-bold text-green-800 dark:text-green-400 font-display">
               Registration Successful!
             </h2>
-            <p className="mt-2 text-sm text-slate-600">
+            <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
               Your account has been created successfully. Redirecting to login...
             </p>
           </div>
 
           <div className="glass-panel p-8 text-center">
-            <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-green-600 mx-auto mb-4"></div>
-            <p className="text-sm text-slate-600">Please wait while we redirect you...</p>
+            <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-green-600 dark:border-green-400 mx-auto mb-4"></div>
+            <p className="text-sm text-slate-600 dark:text-slate-400">Please wait while we redirect you...</p>
           </div>
         </div>
       </div>
@@ -105,7 +110,10 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
   }
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 py-12 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 dark:from-slate-950 dark:via-slate-950 dark:to-slate-900 py-12 px-4 sm:px-6 lg:px-8 transition-colors duration-300 relative">
+      <div className="absolute top-4 right-4">
+        <ThemeToggle />
+      </div>
       <div className="max-w-md w-full space-y-8">
         <div className="text-center">
           <div className="mx-auto h-16 w-16 bg-gradient-to-r from-brand-600 to-accent-600 rounded-2xl flex items-center justify-center shadow-lg">
@@ -114,7 +122,7 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
           <h2 className="mt-6 text-3xl font-bold bg-gradient-to-r from-brand-700 to-accent-700 bg-clip-text text-transparent font-display">
             Create Account
           </h2>
-          <p className="mt-2 text-sm text-slate-600">
+          <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
             Join NammaHealthGuard to access malaria surveillance data
           </p>
         </div>
@@ -122,14 +130,14 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
         <div className="glass-panel p-8">
           <form className="space-y-6" onSubmit={handleSubmit}>
             {error && (
-              <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg text-sm">
+              <div className="bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 text-red-700 dark:text-red-400 px-4 py-3 rounded-lg text-sm">
                 {error}
               </div>
             )}
 
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label htmlFor="username" className="block text-sm font-medium text-slate-700 mb-2">
+                <label htmlFor="username" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
                   Username *
                 </label>
                 <input
@@ -140,14 +148,14 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
                   required
                   value={formData.username}
                   onChange={handleChange}
-                  className="appearance-none relative block w-full px-3 py-3 border border-slate-300 placeholder-slate-500 text-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm"
+                  className="appearance-none relative block w-full px-3 py-3 border border-slate-300 dark:border-slate-700 placeholder-slate-500 dark:placeholder-slate-500 text-slate-900 dark:text-white bg-white dark:bg-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm transition-colors duration-200"
                   placeholder="johndoe"
                   disabled={loading}
                 />
               </div>
 
               <div>
-                <label htmlFor="full_name" className="block text-sm font-medium text-slate-700 mb-2">
+                <label htmlFor="full_name" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
                   Full Name *
                 </label>
                 <input
@@ -158,7 +166,7 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
                   required
                   value={formData.full_name}
                   onChange={handleChange}
-                  className="appearance-none relative block w-full px-3 py-3 border border-slate-300 placeholder-slate-500 text-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm"
+                  className="appearance-none relative block w-full px-3 py-3 border border-slate-300 dark:border-slate-700 placeholder-slate-500 dark:placeholder-slate-500 text-slate-900 dark:text-white bg-white dark:bg-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm transition-colors duration-200"
                   placeholder="John Doe"
                   disabled={loading}
                 />
@@ -166,7 +174,7 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
             </div>
 
             <div>
-              <label htmlFor="email" className="block text-sm font-medium text-slate-700 mb-2">
+              <label htmlFor="email" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
                 Email Address *
               </label>
               <input
@@ -177,14 +185,14 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
                 required
                 value={formData.email}
                 onChange={handleChange}
-                className="appearance-none relative block w-full px-3 py-3 border border-slate-300 placeholder-slate-500 text-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm"
+                className="appearance-none relative block w-full px-3 py-3 border border-slate-300 dark:border-slate-700 placeholder-slate-500 dark:placeholder-slate-500 text-slate-900 dark:text-white bg-white dark:bg-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm transition-colors duration-200"
                 placeholder="john@example.com"
                 disabled={loading}
               />
             </div>
 
             <div>
-              <label htmlFor="organization" className="block text-sm font-medium text-slate-700 mb-2">
+              <label htmlFor="organization" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
                 Organization
               </label>
               <input
@@ -194,14 +202,14 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
                 autoComplete="organization"
                 value={formData.organization}
                 onChange={handleChange}
-                className="appearance-none relative block w-full px-3 py-3 border border-slate-300 placeholder-slate-500 text-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm"
+                className="appearance-none relative block w-full px-3 py-3 border border-slate-300 dark:border-slate-700 placeholder-slate-500 dark:placeholder-slate-500 text-slate-900 dark:text-white bg-white dark:bg-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm transition-colors duration-200"
                 placeholder="BBMP Health Department"
                 disabled={loading}
               />
             </div>
 
             <div>
-              <label htmlFor="phone" className="block text-sm font-medium text-slate-700 mb-2">
+              <label htmlFor="phone" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
                 Phone Number
               </label>
               <input
@@ -211,14 +219,14 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
                 autoComplete="tel"
                 value={formData.phone}
                 onChange={handleChange}
-                className="appearance-none relative block w-full px-3 py-3 border border-slate-300 placeholder-slate-500 text-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm"
+                className="appearance-none relative block w-full px-3 py-3 border border-slate-300 dark:border-slate-700 placeholder-slate-500 dark:placeholder-slate-500 text-slate-900 dark:text-white bg-white dark:bg-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm transition-colors duration-200"
                 placeholder="+91 9876543210"
                 disabled={loading}
               />
             </div>
 
             <div>
-              <label htmlFor="password" className="block text-sm font-medium text-slate-700 mb-2">
+              <label htmlFor="password" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
                 Password *
               </label>
               <div className="relative">
@@ -230,7 +238,7 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
                   required
                   value={formData.password}
                   onChange={handleChange}
-                  className="appearance-none relative block w-full px-3 py-3 pr-10 border border-slate-300 placeholder-slate-500 text-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm"
+                  className="appearance-none relative block w-full px-3 py-3 pr-10 border border-slate-300 dark:border-slate-700 placeholder-slate-500 dark:placeholder-slate-500 text-slate-900 dark:text-white bg-white dark:bg-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm transition-colors duration-200"
                   placeholder="Minimum 8 characters"
                   disabled={loading}
                 />
@@ -241,16 +249,16 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
                   disabled={loading}
                 >
                   {showPassword ? (
-                    <EyeSlashIcon className="h-5 w-5 text-slate-400 hover:text-slate-600" />
+                    <EyeSlashIcon className="h-5 w-5 text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300" />
                   ) : (
-                    <EyeIcon className="h-5 w-5 text-slate-400 hover:text-slate-600" />
+                    <EyeIcon className="h-5 w-5 text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300" />
                   )}
                 </button>
               </div>
             </div>
 
             <div>
-              <label htmlFor="confirmPassword" className="block text-sm font-medium text-slate-700 mb-2">
+              <label htmlFor="confirmPassword" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
                 Confirm Password *
               </label>
               <div className="relative">
@@ -262,7 +270,7 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
                   required
                   value={formData.confirmPassword}
                   onChange={handleChange}
-                  className="appearance-none relative block w-full px-3 py-3 pr-10 border border-slate-300 placeholder-slate-500 text-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm"
+                  className="appearance-none relative block w-full px-3 py-3 pr-10 border border-slate-300 dark:border-slate-700 placeholder-slate-500 dark:placeholder-slate-500 text-slate-900 dark:text-white bg-white dark:bg-slate-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 focus:z-10 sm:text-sm transition-colors duration-200"
                   placeholder="Confirm your password"
                   disabled={loading}
                 />
@@ -273,9 +281,9 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
                   disabled={loading}
                 >
                   {showConfirmPassword ? (
-                    <EyeSlashIcon className="h-5 w-5 text-slate-400 hover:text-slate-600" />
+                    <EyeSlashIcon className="h-5 w-5 text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300" />
                   ) : (
-                    <EyeIcon className="h-5 w-5 text-slate-400 hover:text-slate-600" />
+                    <EyeIcon className="h-5 w-5 text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300" />
                   )}
                 </button>
               </div>
@@ -302,7 +310,7 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
               <button
                 type="button"
                 onClick={onSwitchToLogin}
-                className="text-sm text-brand-600 hover:text-brand-500 font-medium"
+                className="text-sm text-brand-600 hover:text-brand-500 dark:text-brand-400 dark:hover:text-brand-300 font-medium"
                 disabled={loading}
               >
                 Already have an account? Sign in
@@ -312,7 +320,7 @@ const Register = ({ onRegister, onSwitchToLogin, onClose }) => {
         </div>
 
         {/* Terms */}
-        <div className="text-center text-xs text-slate-500">
+        <div className="text-center text-xs text-slate-500 dark:text-slate-400">
           By creating an account, you agree to our terms of service and privacy policy.
         </div>
       </div>

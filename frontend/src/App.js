@@ -6,6 +6,7 @@ import Register from './components/Register';
 import LoadingSpinner from './components/LoadingSpinner';
 import ErrorMessage from './components/ErrorMessage';
 import apiService from './services/api';
+import { ThemeProvider } from './context/ThemeContext';
 
 // Authentication helper functions
 const getAuthToken = () => localStorage.getItem('authToken');
@@ -130,37 +131,45 @@ function App() {
   // Show loading spinner during initial load
   if (loading && !isAuthenticated) {
     return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
-        <LoadingSpinner />
-      </div>
+      <ThemeProvider>
+        <div className="min-h-screen bg-gray-50 dark:bg-dark-bg flex items-center justify-center">
+          <LoadingSpinner />
+        </div>
+      </ThemeProvider>
     );
   }
 
   // Show authentication views if not authenticated
   if (!isAuthenticated) {
-    return currentView === 'login' ? (
-      <Login
-        onLogin={handleLogin}
-        onSwitchToRegister={switchToRegister}
-      />
-    ) : (
-      <Register
-        onRegister={handleLogin}
-        onSwitchToLogin={switchToLogin}
-      />
+    return (
+      <ThemeProvider>
+        {currentView === 'login' ? (
+          <Login
+            onLogin={handleLogin}
+            onSwitchToRegister={switchToRegister}
+          />
+        ) : (
+          <Register
+            onRegister={handleLogin}
+            onSwitchToLogin={switchToLogin}
+          />
+        )}
+      </ThemeProvider>
     );
   }
 
   // Show dashboard if authenticated
   return (
-    <div className="min-h-screen bg-gray-50">
-      <Dashboard
-        data={data}
-        onRefresh={refreshData}
-        user={user}
-        onLogout={handleLogout}
-      />
-    </div>
+    <ThemeProvider>
+      <div className="min-h-screen bg-gray-50 dark:bg-dark-bg transition-colors duration-300">
+        <Dashboard
+          data={data}
+          onRefresh={refreshData}
+          user={user}
+          onLogout={handleLogout}
+        />
+      </div>
+    </ThemeProvider>
   );
 }
 

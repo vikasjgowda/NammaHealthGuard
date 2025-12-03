@@ -62,11 +62,11 @@ const StatsCards = ({ data }) => {
 
   const getColorClasses = (color) => {
     const colors = {
-      brand: 'bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white',
-      green: 'bg-green-50 text-green-600 group-hover:bg-green-600 group-hover:text-white',
-      red: 'bg-red-50 text-red-600 group-hover:bg-red-600 group-hover:text-white',
-      accent: 'bg-accent-50 text-accent-600 group-hover:bg-accent-600 group-hover:text-white',
-      orange: 'bg-orange-50 text-orange-600 group-hover:bg-orange-600 group-hover:text-white',
+      brand: 'bg-brand-50 text-brand-600 dark:bg-brand-950/30 dark:text-brand-400 group-hover:bg-brand-600 group-hover:text-white dark:group-hover:bg-brand-600 dark:group-hover:text-white',
+      green: 'bg-green-50 text-green-600 dark:bg-green-950/30 dark:text-green-400 group-hover:bg-green-600 group-hover:text-white dark:group-hover:bg-green-600 dark:group-hover:text-white',
+      red: 'bg-red-50 text-red-600 dark:bg-red-950/30 dark:text-red-400 group-hover:bg-red-600 group-hover:text-white dark:group-hover:bg-red-600 dark:group-hover:text-white',
+      accent: 'bg-accent-50 text-accent-600 dark:bg-accent-950/30 dark:text-accent-400 group-hover:bg-accent-600 group-hover:text-white dark:group-hover:bg-accent-600 dark:group-hover:text-white',
+      orange: 'bg-orange-50 text-orange-600 dark:bg-orange-950/30 dark:text-orange-400 group-hover:bg-orange-600 group-hover:text-white dark:group-hover:bg-orange-600 dark:group-hover:text-white',
     };
     return colors[color] || colors.brand;
   };
@@ -93,19 +93,19 @@ const StatsCards = ({ data }) => {
           </div>
 
           <div>
-            <h3 className="text-slate-500 text-sm font-medium mb-1">{stat.name}</h3>
+            <h3 className="text-slate-500 dark:text-slate-400 text-sm font-medium mb-1">{stat.name}</h3>
             <div className="flex items-baseline space-x-2">
-              <span className="text-2xl font-bold text-slate-800 group-hover:text-brand-700 transition-colors duration-300">
+              <span className="text-2xl font-bold text-slate-800 dark:text-slate-100 group-hover:text-brand-700 dark:group-hover:text-brand-300 transition-colors duration-300">
                 {stat.value}
               </span>
             </div>
-            <p className="text-xs text-slate-400 mt-2 font-medium">
+            <p className="text-xs text-slate-400 dark:text-slate-500 mt-2 font-medium">
               {stat.description}
             </p>
           </div>
 
           {/* Decorative background element */}
-          <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-gradient-to-br from-slate-100 to-slate-50 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10"></div>
+          <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-gradient-to-br from-slate-100 to-slate-50 dark:from-slate-800 dark:to-slate-900 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10"></div>
         </div>
       ))}
     </div>

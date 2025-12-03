@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+    darkMode: 'class',
     content: [
         "./src/**/*.{js,jsx,ts,tsx}",
         "./public/index.html",
@@ -40,8 +41,8 @@ module.exports = {
                     critical: '#7f1d1d',
                 },
                 dark: {
-                    bg: '#0f172a',
-                    card: '#1e293b',
+                    bg: '#020617', // slate-950
+                    card: '#0f172a', // slate-900
                     text: '#f8fafc',
                     muted: '#94a3b8',
                 }

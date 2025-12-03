@@ -3,6 +3,7 @@ import { MapContainer, TileLayer, GeoJSON, useMap } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
 import apiService from '../services/api';
+import { useTheme } from '../context/ThemeContext';
 
 // Fix for default marker icon
 delete L.Icon.Default.prototype._getIconUrl;
@@ -14,6 +15,7 @@ L.Icon.Default.mergeOptions({
 
 const Legend = () => {
   const map = useMap();
+  const { theme } = useTheme();
 
   useEffect(() => {
     const legend = L.control({ position: 'bottomright' });
@@ -24,14 +26,14 @@ const Legend = () => {
       const colors = ['#10b981', '#f59e0b', '#ef4444', '#7f1d1d'];
       const labels = ['Low', 'Moderate', 'High', 'Critical'];
 
-      let labelsHtml = '<div class="bg-white/90 backdrop-blur-sm p-3 rounded-lg shadow-lg border border-slate-200">';
-      labelsHtml += '<h4 class="text-xs font-bold text-slate-700 mb-2 uppercase">Risk Levels</h4>';
+      let labelsHtml = `<div class="bg-white/90 dark:bg-slate-950/90 backdrop-blur-sm p-3 rounded-lg shadow-lg border border-slate-200 dark:border-slate-800">`;
+      labelsHtml += `<h4 class="text-xs font-bold text-slate-700 dark:text-slate-200 mb-2 uppercase">Risk Levels</h4>`;
 
       for (let i = 0; i < grades.length; i++) {
         labelsHtml +=
           '<div class="flex items-center mb-1">' +
           '<i style="background:' + colors[i] + '; width: 12px; height: 12px; display: inline-block; margin-right: 8px; border-radius: 2px;"></i> ' +
-          '<span class="text-xs text-slate-600">' + labels[i] + '</span>' +
+          '<span class="text-xs text-slate-600 dark:text-slate-300">' + labels[i] + '</span>' +
           '</div>';
       }
       labelsHtml += '</div>';
@@ -41,21 +43,28 @@ const Legend = () => {
 
     legend.addTo(map);
     return () => legend.remove();
-  }, [map]);
+  }, [map, theme]);
 
   return null;
 };
 
-const MalariaMap = ({ predictions, wards, onWardSelect }) => {
+const MalariaMap = ({ predictions, wards, selectedWard, onWardSelect }) => {
+  const { theme } = useTheme();
   const [geoJsonData, setGeoJsonData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const predictionsRef = useRef(predictions);
+  const selectedWardRef = useRef(selectedWard);
 
   // Update ref whenever predictions change
   useEffect(() => {
     predictionsRef.current = predictions;
   }, [predictions]);
+
+  // Update ref whenever selectedWard changes
+  useEffect(() => {
+    selectedWardRef.current = selectedWard;
+  }, [selectedWard]);
 
   useEffect(() => {
     const fetchWardData = async () => {
@@ -105,6 +114,18 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
     const wardId = feature.properties.ward_id;
     const prediction = predictions.find(p => p.ward_id === wardId);
     const riskLevel = prediction ? prediction.risk_level : 'unknown';
+    const isSelected = selectedWard?.ward_id === wardId;
+
+    if (isSelected) {
+      return {
+        fillColor: getRiskColor(riskLevel),
+        weight: 3,
+        opacity: 1,
+        color: '#0ea5e9', // Brand color for selection
+        dashArray: '',
+        fillOpacity: 0.8
+      };
+    }
 
     return {
       fillColor: getRiskColor(riskLevel),
@@ -167,28 +188,45 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
       },
       mouseout: (e) => {
         const layer = e.target;
-        // Use ref to get latest predictions for reset
         const currentPredictions = predictionsRef.current;
         const prediction = currentPredictions.find(p => p.ward_id === wardId);
         const riskLevel = prediction ? prediction.risk_level : 'unknown';
 
-        layer.setStyle({
-          fillColor: getRiskColor(riskLevel),
-          weight: 2,
-          color: 'white',
-          dashArray: '3',
-          fillOpacity: 0.6
-        });
+        // Check if this ward is currently selected using the ref
+        const isSelected = selectedWardRef.current?.ward_id === wardId;
+
+        if (isSelected) {
+          layer.setStyle({
+            fillColor: getRiskColor(riskLevel),
+            weight: 3,
+            opacity: 1,
+            color: '#0ea5e9',
+            dashArray: '',
+            fillOpacity: 0.8
+          });
+        } else {
+          layer.setStyle({
+            fillColor: getRiskColor(riskLevel),
+            weight: 2,
+            opacity: 1,
+            color: 'white',
+            dashArray: '3',
+            fillOpacity: 0.6
+          });
+        }
       },
       click: () => {
         const currentPredictions = predictionsRef.current;
         const prediction = currentPredictions.find(p => p.ward_id === wardId);
-        if (prediction) {
-          onWardSelect({
-            ...feature.properties,
-            ...prediction
-          });
-        }
+
+        onWardSelect({
+          ...feature.properties,
+          ...(prediction || {
+            prediction: 0,
+            risk_level: 'unknown',
+            confidence: 0
+          })
+        });
       }
     });
   };
@@ -234,7 +272,7 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
   }
 
   return (
-    <div className="h-full w-full rounded-2xl overflow-hidden shadow-inner border border-slate-200 relative z-0">
+    <div className="h-full w-full rounded-2xl overflow-hidden shadow-inner border border-slate-200 dark:border-slate-800 relative z-0">
       <MapContainer
         center={[12.9716, 77.5946]}
         zoom={12}
@@ -243,7 +281,10 @@ const MalariaMap = ({ predictions, wards, onWardSelect }) => {
       >
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-          url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+          url={theme === 'dark'
+            ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+            : "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+          }
         />
         {geoJsonData && (
           <GeoJSON
